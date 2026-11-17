@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Real enforcement of the PII guard. Installed by scripts/install-hooks.sh (core.hooksPath).
+root="$(git rev-parse --show-toplevel)"
+exec "$root/scripts/pii-check.sh" --staged

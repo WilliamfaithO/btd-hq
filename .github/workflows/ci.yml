@@ -1,0 +1,17 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: PII guard (all tracked files)
+        run: bash scripts/pii-check.sh --all
+      - name: Validate Claude Code setup
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 -I scripts/validate.py

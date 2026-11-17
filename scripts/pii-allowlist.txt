@@ -1,0 +1,10 @@
+# Values the PII guard lets through. One per line, lowercase.
+# "@domain" lines allow any address at that domain. Other lines are exact matches.
+# Add entries deliberately: only public company contact details belong here.
+
+@bartimedebrief.com
+bartimedebriefteam@gmail.com
+@example.com
+@example.org
+noreply@anthropic.com
+@users.noreply.github.com

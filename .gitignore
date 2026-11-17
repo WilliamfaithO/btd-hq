@@ -1,0 +1,33 @@
+# Personal data and raw assets: never in git
+data/*
+!data/README.md
+*.csv
+*.xlsx
+*.xls
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output and tooling
+node_modules/
+.next/
+.vercel/
+dist/
+.turbo/
+coverage/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Claude Code local-only files
+.claude/settings.local.json
+.claude/worktrees/
