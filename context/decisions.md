@@ -15,3 +15,8 @@ Append new decisions at the bottom with `/decide`. Format: date, decision, why, 
 ## 2026-11-16: Autonomy line
 - Decision: Claude acts freely on internal work; external sends, spend, publishing, legal and bank filings, production deploys and personal data sharing need the founder's explicit go (see `CLAUDE.md`).
 - Reverse: the founder can loosen it at any time.
+
+## 2026-11-17: Defer creating the Supabase project
+- Decision: do not create the Supabase project yet. Create it when the first consented Member Card data exists (target: the next event after Fisayo), on the free tier.
+- Why: nothing earns or saves money from it this week; the free tier pauses idle projects; the schema is still a parse-checked draft that needs review. Supabase is the future system of record for people, consents and suppression, not a needed piece for the Fisayo event.
+- Decided by: Claude (founder gave a go to create it if needed). Reverse: create it any time; founder go already given.
