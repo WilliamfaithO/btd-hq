@@ -1,0 +1,2 @@
+# Same CPU speech/alignment and face tools as Mac. Windows x64 / Python 3.11.
+-r requirements-macos.txt

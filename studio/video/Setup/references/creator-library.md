@@ -1,0 +1,31 @@
+# The creator's growing library
+
+The shipped kit has no demo footage or preselected animation collection. The creator builds a local library from their own uploads and the animations they actually want to reuse. The editor handles these tools in conversation; no new user form or template-selection step is introduced.
+
+## Supplied B-roll
+
+When a creator identifies a folder/batch as B-roll, inventory it with `scripts/media-library.py import <folder> --recursive --collection <name>`. If they supplied it for this edit, add `--job <job>` so its intended use is recorded. A batch uploaded just for organization does not acquire current-job permission. Files are copied and hashed without modifying the supplied originals. Duplicate bytes become one asset, retaining collection and provided-for-job memberships. Metadata and representative frames support inspection; unreviewed uploads remain explicitly marked. Do not make whole-library curation a prerequisite to editing one video.
+
+Inspect the representative images and relevant moving passages. Describe actual subject/action, setting, shot size, movement, orientation, useful moments and limitations. Use `describe <id> --description ... --tags ... --collection ... --evidence ...` to record that observation. A filename or three thumbnails do not establish an entire clip's contents or motion quality. Do not claim automatic scene understanding from metadata alone. If the host cannot inspect movement, say what was inspected and keep the limitation.
+
+Search descriptions/tags/collections with `find <query>`; use synonyms and judgment when interpreting a request. This is local indexed search, not an installed semantic embedding model or a stock service. The editor may select fitting passages from a batch supplied for this job. Older library footage needs a creator request/agreement or explicit standing permission. Suggest a useful older clip in the existing direction conversation; do not insert random archive footage or create another mandatory review stop.
+
+Stage a current-job upload with `stage <id> --job <job>`. For older footage pass `--note '<actual creator use instruction>'`. Without either provenance or standing permission, staging refuses. Declare the actual passage in the beat plan; staging rechecks the hash and keeps rights/provenance plus the use instruction. To record a real standing request such as “use my B-roll library whenever relevant,” run `media-library.py policy --reuse automatic --note '<actual instruction>'`. `--reuse provided-or-requested` restores the default. The policy is in profile.library_preferences.broll and frozen in new jobs. A new permission does not silently alter an existing context; use that job's actual instruction. Revoking standing permission blocks later automatic staging even for an older context.
+
+## Reusable animations
+
+Saving and using are separate decisions. At any point the creator can say “save that timer animation,” or “finish this video and save the three-step build.” Finalization alone does not save every graphic, nor does saving grant blanket future use. Do not interrupt every edit with a library question; offer a useful save only when warranted. Learning ordinary feedback continues independently.
+
+When the creator asks to save an animation, isolate its editable mechanism and required local assets from that job. Expose copy, fonts/colors, geometry/aspect, word/contact anchors, media and sound as adaptation inputs. Remove hard-coded source footage and job-specific paths. Keep root media, one native clock and the normal deterministic render contract. A library item is an editable construction, not a screenshot or a baked copy of the old video.
+
+Use `motion-library.py save <job> --source parts/<component> --id <name> --name ... --purpose ... --note '<actual creator reuse request>'`. Tags and a parameters JSON are optional. A referenced artifact can retain the exact reviewed hash and approval status; this does not by itself prove which source bytes produced it. The component still needs real review when adapted.
+
+Snapshots live in `Signature Style/Animations/<style>/`, with immutable content versions, a file manifest, source-job provenance and the creator's instruction. Saved code/assets are independent of later changes to the old project. There is no movie payload in a saved source component. Creator styles remain isolated.
+
+The editor still uses general craft knowledge autonomously. A particular saved creator animation is optional: look up a relevant construction with `motion-library.py find <intent> --style <style>` when requested or useful, and suggest it in the existing plan. Apply it only when the creator agrees for this job, or has given explicit standing permission. No mandatory catalog inspection, automatic remixing of old graphics or repeated use merely because an item exists.
+
+`stage <id> --job <job> --note '<actual creator agreement to use it here>'` verifies/copies the source and records permission. With no current-job note it requires an explicit automatic-reuse policy frozen in this context and still in effect. Record a real standing request with `motion-library.py policy --style <style> --reuse automatic --note '<actual instruction>'`; `--reuse suggest` revokes it. The creator can allow animation reuse without allowing old B-roll, or vice versa. Standing permission still requires relevance, adaptation and the normal plan/review. Saving a construction does not set this policy.
+
+Staging defaults to the catalog version frozen for that job. Selecting a newer explicit version is a deliberate input change, subject to the same use permission. Never import a mutable global library file directly during rendering.
+
+Staging registers the component receipt in recipe design.animation_bindings when a recipe exists; stage after the working plan is created. Direction approval records the saved version and binds all current local files, explicitly noting whether they were adapted. The immutable library source is preserved. Adapt the staged source and actual media/word/sound inputs before agreement. Do not claim the act of saving or staging establishes premium quality, exact reference matching or creator acceptance of a new edit.

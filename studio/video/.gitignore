@@ -1,0 +1,14 @@
+Setup/.venv/
+Setup/node_modules/
+Setup/.setup/
+Setup/runtime/
+Setup/media/
+**/__pycache__/
+**/.DS_Store
+Projects/*
+Raw/*
+Setup/.update-backups/
+Recipes/My recipes/*
+!Recipes/My recipes/README.md
+Recipes/My scenes/*
+!Recipes/My scenes/README.md

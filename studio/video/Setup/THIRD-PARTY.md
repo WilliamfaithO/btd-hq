@@ -1,0 +1,13 @@
+# Dependencies and contents
+
+The first-party workflow, craft guidance and editing/component code use the root MIT license. No creator recording, private job, personal font, sample matte/track, demonstration video, generic device model, credentials or machine-learning weights are distributed.
+
+The recipient installs the pinned HyperFrames 0.9.31 npm dependency tree, WhisperX 3.8.6, FFmpeg, Python/Pillow, uv and the rendering browser. Their licenses/model terms remain applicable. Inter Regular/Bold are included under SIL OFL 1.1 with assets/fonts/OFL-Inter.txt. The local GSAP runtime is staged during setup under its upstream terms. The npm tree, optional build tool and platform packages are locked by package-lock.json.
+
+Setup downloads the YuNet face-detection model (MIT, OpenCV Zoo; pinned Hugging Face revision and SHA-256 in scripts/face.py) into .setup/face and installs opencv-python-headless 5.0.0.93 (Apache-2.0) to measure where the creator's face sits, so camera moves stay centered. The model is not embedded in the ZIP. Setup downloads the official local SFX library using the revision and checksums in sfx-lock.json, retaining upstream credits and verifying decodes. No sound binaries are embedded in the ZIP. yt-dlp is pinned for creator-supplied media imports. Core recorded-voice editing needs no paid asset/API account. Installation contacts package/model distributors; the selected AI app processes submitted material under that account's settings.
+
+Three.js 0.181.2 is vendored in assets/three/three.module.js and three.core.js and compiled into workflows/motion-language/three-scenes.js for optional material shaders. Its MIT notice is retained in assets/three/LICENSE and the compiled file. Source: https://www.npmjs.com/package/three/v/0.181.2 . No device/city/map geometry or map dataset is included.
+
+assets/materials/material-atlas.png is an original image generated with the built-in image tool. Its prompt, quadrant description and SHA-256 are in manifest.json. Paper/print mechanisms sample its regions; no external texture was copied. It is provided for use/adaptation with the kit; the MIT code license does not assert copyright protection over generated pixels. assets/effect-samples contains independently authored illustrative SVG captures, labeled as such, plus their manifest. They are editable reference inputs, not real reporting/testimony/engagement evidence. Production proof uses actual supplied captures unless an illustrative input is explicitly selected.
+
+Use media/fonts you are entitled to use and retain their notices. External reference GIFs, creator prompts, device meshes and other creators' effect code are not redistributed.

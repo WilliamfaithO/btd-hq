@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "recipe": "clean-talking-head",
+  "captions": true,
+  "scenes": [],
+  "notes": "Populate from the approved canonical transcript and actual supplied assets. All scene times are seconds on the cut timeline."
+}

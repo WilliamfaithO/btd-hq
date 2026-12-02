@@ -1,0 +1,203 @@
+{
+  "version": "2.0.0",
+  "default": "source-led",
+  "recipes": [
+    {
+      "id": "source-led",
+      "title": "Create from the brief",
+      "description": "Build the actual thought from its canonical words, performance, source geometry and creator style.",
+      "scene_defaults": [
+        "footage"
+      ],
+      "inputs": [
+        "recording or reviewed script"
+      ],
+      "supports_generated": true,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "clean-talking-head",
+      "title": "Clean talking head",
+      "description": "A tightened recording, optional captions, minimal intervention.",
+      "scene_defaults": [
+        "footage",
+        "footage",
+        "footage"
+      ],
+      "inputs": [
+        "recording"
+      ],
+      "supports_generated": false,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "broll-teaching",
+      "title": "B-roll teaching Reel",
+      "description": "Explain with your recording, then show supplied supporting media.",
+      "scene_defaults": [
+        "footage",
+        "broll",
+        "callout"
+      ],
+      "inputs": [
+        "recording",
+        "supporting media"
+      ],
+      "supports_generated": false,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "screen-tutorial",
+      "title": "Screen tutorial",
+      "description": "Explain a real screen recording with a focused instruction and takeaway.",
+      "scene_defaults": [
+        "screen",
+        "callout",
+        "screen"
+      ],
+      "inputs": [
+        "screen recording"
+      ],
+      "supports_generated": false,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "story-opinion",
+      "title": "Story or opinion",
+      "description": "Let the speaker lead; emphasize one turning point.",
+      "scene_defaults": [
+        "footage",
+        "quote",
+        "footage"
+      ],
+      "inputs": [
+        "recording"
+      ],
+      "supports_generated": false,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "comparison-list",
+      "title": "Comparison or list",
+      "description": "Present ordered points or an honest side-by-side comparison.",
+      "scene_defaults": [
+        "title",
+        "comparison",
+        "steps"
+      ],
+      "inputs": [
+        "recording or supplied narration"
+      ],
+      "supports_generated": false,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "faceless-explainer",
+      "title": "Faceless explainer",
+      "description": "Use your narration or a reviewed script with clear text and diagrams.",
+      "scene_defaults": [
+        "title",
+        "steps",
+        "callout"
+      ],
+      "inputs": [
+        "narration or script"
+      ],
+      "supports_generated": true,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "product-reveal",
+      "title": "Product reveal",
+      "description": "Introduce a real product, demonstrate it, close on its value.",
+      "scene_defaults": [
+        "title",
+        "screen",
+        "callout"
+      ],
+      "inputs": [
+        "product images or screen recording"
+      ],
+      "supports_generated": true,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "website-walkthrough",
+      "title": "Website walkthrough",
+      "description": "Show supplied website captures in a simple browser frame.",
+      "scene_defaults": [
+        "title",
+        "screen",
+        "steps"
+      ],
+      "inputs": [
+        "website screenshots or recording"
+      ],
+      "supports_generated": true,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "youtube-opening",
+      "title": "YouTube opening",
+      "description": "A landscape opening that promises, demonstrates and enters the lesson.",
+      "scene_defaults": [
+        "title",
+        "broll",
+        "callout"
+      ],
+      "inputs": [
+        "recording and optional supporting media"
+      ],
+      "supports_generated": false,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    },
+    {
+      "id": "motion-card",
+      "title": "Motion card",
+      "description": "A short title, statistic, quote or process graphic.",
+      "scene_defaults": [
+        "title",
+        "steps",
+        "callout"
+      ],
+      "inputs": [
+        "words or data"
+      ],
+      "supports_generated": true,
+      "status": "adaptable-structure",
+      "style": "inherit creator profile",
+      "missing_media": "Retain the primary recording until the creator supplies real media; never invent evidence.",
+      "entry": "Recipes/README.md"
+    }
+  ],
+  "purpose": "Internal narrative structures. The editor interprets the creator brief; no template selection is required."
+}

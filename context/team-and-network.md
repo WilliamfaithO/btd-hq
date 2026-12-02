@@ -27,7 +27,7 @@ Proposed Fisayo-night roles (confirm availability first):
 
 Founder's own assessment (11 Nov): volunteers are willing but not yet reliable for serious hand-off; much is still on him. Design principle: Tier A tasks never rest on a volunteer alone.
 
-Other: Chekwube Okonkwo, a friend, may design the new brand identity; needs a briefing on what BTD is (Claude can write the brand brief).
+Other: Chekwube Okonkwo (also known as Nite Magician), co-founder and lead creative director of Magic Carpet Studios, and a friend of the founder. Open to designing the BTD identity mark and possibly a character (stated, 2 Dec 2026). Brief drafted at `context/brand/identity-brief.md`, not yet sent. Founder's instruction: do not research him.
 
 ## Speakers
 
@@ -45,3 +45,10 @@ Abiodun's leads (roles as given by him, mostly unverified): Paulo Abamwa (Yellow
 - Jazz Parker: a Los Angeles marketer who helps people raise funds; not a fit, may refer.
 - Obianuju Akinlolu and Tola Akinhanmi: speakers, no wider bank conversation beyond sponsorship asks.
 - The PiggyVest co-founder and CMO follows BTD posts but has not moved.
+
+## New relationships (2 Dec 2026)
+
+Met by the founder at an event in late Nov 2026 (stated). Contact details live in Airtable People, not here.
+
+- Wale Agbeyangi, Group Managing Director, Cordros Capital. Card received. Angles: sponsor, publication readership, investor and HNI rooms. Follow-up drafted, not sent.
+- The CEO of Pulse Africa. Founder lost her card. Public sources name Katharina Link as CEO of Pulse Africa and of Business Insider Africa (inference that she is the person he met; confirm). Warm route: Torisheju Ogbe, Senior Digital Growth Strategist at Pulse Nigeria, who held a strategy call with the founder on 15 Oct 2026. Earlier Pulse partnership thread: Lauretta Chimaeze (Aug 2026).

@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "enabled": true,
+  "identity": "Creator fonts, colors, footage and reference choices own the look. Neutral starter identity and aesthetic guidance are editable recommendations.",
+  "default_decorations": [],
+  "opt_in_materials": [
+    "glow",
+    "glass",
+    "crt",
+    "paper"
+  ],
+  "avoid_by_default": [
+    "gradient-text",
+    "decorative-glow",
+    "floating-shapes",
+    "glass-everywhere",
+    "caption-pills",
+    "perpetual-camera",
+    "identical-card-entrances",
+    "decorative-eyebrows",
+    "fake-handwriting",
+    "fabricated-proof"
+  ],
+  "motion": [
+    "Default to quick word-triggered catches and reveals. Adapt spacing and holds to the delivery or explicit slower direction.",
+    "Choose a visual that enacts the sentence or shows actual proof.",
+    "Author action-specific approach, contact, recoil, settle, useful hold and handoff.",
+    "Camera moves are natural: a subtle reframe (instant change of framing), a push in held through the thought, a slow creep that cuts back, a snap zoom, a slide over or a pull-back reveal (references/camera-words.md); no bounce or rebound. Graphics landing never jolt the footage.",
+    "Keep camera, object, attached label and internal content distinct.",
+    "Preserve the same object and source time across a connected transformation.",
+    "Follow the performance and the creator's pace. No effect quotas or mandatory constant movement."
+  ],
+  "layout": [
+    "Measure actual face, hand, caption and proof space.",
+    "One primary read at a time; avoid stacking decorative shells.",
+    "Use semantic numbers and labels, not automatic uppercase kickers.",
+    "Keep display tracking at or above -0.04em; fit real copy instead of squeezing it.",
+    "No automatic heavy shadows, oversized rounding or black caption backing."
+  ],
+  "review": [
+    "Inspect encoded arrival/contact/settle/hold frames and full-speed handoffs.",
+    "Check phone-size words, moving media, masks and continuity.",
+    "Check action sound separately from music; listen to the exact export when sound is intended.",
+    "A passing mechanical checker never establishes creative acceptance."
+  ],
+  "exceptions": "Creator direction overrides these aesthetic recommendations. Adapt this file for the creator or set enabled false; a job can set design.taste_enabled false. Existing design.taste_exceptions may retain specific intent but are optional, not a permission form. Preserve honest source/approval records and valid render inputs independently of aesthetic choices."
+}
