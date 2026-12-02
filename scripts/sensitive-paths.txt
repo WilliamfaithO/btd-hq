@@ -1,0 +1,26 @@
+# Edits to these files always stop and ask the founder first (enforced by .claude/hooks/guard-sensitive.sh).
+# Repo-relative globs; * matches across folders. Adding a line here is fine; removing one needs the founder's word.
+
+# Company truth
+context/company.md
+context/decisions.md
+context/claims-register.md
+context/funding-and-runway.md
+context/mission-and-strategy.md
+context/team-and-network.md
+ops/admin/*
+
+# The rules every department runs on
+CLAUDE.md
+*/CLAUDE.md
+.claude/settings.json
+*/.claude/settings.json
+.claude/hooks/*
+scripts/pii-*
+scripts/sensitive-paths.txt
+
+# Approved brand and published work
+context/brand/approved/*
+studio/*/style/approved/*
+studio/video/Signature Style/*
+goods/*/approved/*

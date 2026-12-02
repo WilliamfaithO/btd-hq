@@ -1,0 +1,1700 @@
+{
+  "scope": "Optional visual ideas and footage constraints, not a fixed effect menu or installed preset pack. Names describe what happens on screen. Adapt every treatment to the creator’s style, actual footage and plan; new combinations and original treatments are welcome.",
+  "provenance": "Self-contained adapted authoring guidance. The local_tools section lists the included tools. No original effect code, external footage or external creator project is required by this catalog.",
+  "effects": [
+    {
+      "key": "subject-outside-card",
+      "name": "Subject extending beyond a video card",
+      "visual_action": "The video shrinks into a card and your head and hands pop out of it.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure head/body/hand bounds and keep their masks aligned with the source video.",
+        "constraints": "Use a continuous medium or wide shot with space around the head and gestures. Hair, fingers, hoods and overlapping silhouettes require careful mask review."
+      },
+      "content_required": "The creator’s own talking-head footage.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "frame-break",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Let the framing change emphasize a spoken turn; the foreground crosses the card edge as the card resolves.",
+        "phases": [
+          {
+            "action": "Card reframe",
+            "seconds": [
+              0.16,
+              0.3
+            ],
+            "instruction": "Move the base image and matching foreground together into the smaller card."
+          },
+          {
+            "action": "Edge crossing",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Let the existing head/hand silhouette extend beyond the card; this overlaps the reframe."
+          },
+          {
+            "action": "Gesture hold",
+            "seconds": [
+              0.55,
+              1.3
+            ],
+            "instruction": "Keep the composition stable while the real performance supplies movement."
+          },
+          {
+            "action": "Return",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Restore the full frame or carry the card into the next scene without a source-time jump."
+          }
+        ],
+        "coordination": "Base and foreground must match source frame, scale, crop and time on every frame.",
+        "faster": "Use one crisp reframe and a clean hold; do not add repeated zooms to every gesture.",
+        "slower": "Allow the performance to breathe in the held card rather than slowing matte and base independently.",
+        "sound": "One short frame catch, optional light motion cue; no sound on each naturally moving hand.",
+        "verify": "Check hair, fingers and the moving seam at peak travel and the return; any doubled subject is a failure.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Let the framing change emphasize a spoken turn; the foreground crosses the card edge as the card resolves. Card reframe: 0.16–0.30s; Edge crossing: 0.08–0.16s; Gesture hold: 0.55–1.30s; Return: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One short frame catch, optional light motion cue; no sound on each naturally moving hand. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "background-word-sequence",
+      "name": "Large words behind the subject",
+      "visual_action": "Giant words march behind you and swap on the word you say.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium"
+        ],
+        "camera": [
+          "still"
+        ],
+        "open_wall": "above",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Keep the background text plane stable and the subject mask aligned; define foreground furniture masks where needed.",
+        "constraints": "A locked shot and clear background make this easiest. Measure each word for the actual frame instead of assuming a fixed length fits. Preserve foreground furniture and readable captions."
+      },
+      "content_required": "Exact words from the canonical transcript.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "rear-type",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Reveal the complete rear phrase on the spoken emphasis; use subsequent phrases only on their own thoughts.",
+        "phases": [
+          {
+            "action": "Rear phrase catch",
+            "seconds": [
+              0.1,
+              0.18
+            ],
+            "instruction": "Catch measured words behind the subject with usable clearance."
+          },
+          {
+            "action": "Settle",
+            "seconds": [
+              0.06,
+              0.14
+            ],
+            "instruction": "Stop the type while the person continues naturally."
+          },
+          {
+            "action": "Read",
+            "seconds": [
+              0.45,
+              1.1
+            ],
+            "instruction": "Keep the full phrase legible where the subject does not cover it."
+          },
+          {
+            "action": "Phrase handoff",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Clear or replace the phrase on the next thought; do not trail letters behind speech."
+          }
+        ],
+        "coordination": "The subject matte stays source-synchronous; rear type moves independently behind it, never on top of the face.",
+        "faster": "Tighten catch and handoff, or use fewer phrases; preserve complete-word reading.",
+        "slower": "Extend the held phrase and reduce scale/travel while keeping the spoken trigger.",
+        "sound": "One subtle phrase catch if useful. Keep ordinary caption motion quiet.",
+        "verify": "Check phone-size wording, occlusion, hair edges and the exact phrase onset.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Reveal the complete rear phrase on the spoken emphasis; use subsequent phrases only on their own thoughts. Rear phrase catch: 0.10–0.18s; Settle: 0.06–0.14s; Read: 0.45–1.10s; Phrase handoff: 0.08–0.16s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One subtle phrase catch if useful. Keep ordinary caption motion quiet. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "face-reframing",
+      "name": "Natural camera: reframe, snap zoom, creep, push, slide, pull-back or crop cut",
+      "visual_action": "A subtle reframe (instant change of framing), a snap zoom on a key word, a push in held through the thought, a slow creep through a build that cuts back, a slide over to make room, a pull-back reveal or an instant crop cut (references/camera-words.md); no bounce. Controls in Setup/recipes/effects-catalog.json.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Author or measure a face-following crop; stabilize anchors and bound the movement.",
+        "constraints": "Keep the face visible. Use the actual source resolution to limit enlargement and inspect softness. Motivate a zoom by the story rather than every graphic arrival."
+      },
+      "content_required": "The creator’s own footage and a planned reason to reframe.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "face-reframe",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "A new thought, a key word, a build or a punchline in the delivery; never a timer.",
+        "phases": [
+          {
+            "action": "Gentle reframe or push",
+            "seconds": [
+              0.4,
+              0.6
+            ],
+            "instruction": "Ease toward a slightly closer, face-centered crop with a definite stop and no rebound."
+          },
+          {
+            "action": "Quick zoom or step",
+            "seconds": [
+              0.14,
+              0.22
+            ],
+            "instruction": "For a hit word or the next level of a stepped push: fast, eased, no overshoot."
+          },
+          {
+            "action": "Performance hold",
+            "seconds": [
+              0.6,
+              3.0
+            ],
+            "instruction": "Stay with the speaker through the thought; let the actual face and gestures move."
+          },
+          {
+            "action": "Return or cut",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Cut back on a release, or continue straight into the next move."
+          }
+        ],
+        "coordination": "Source crop, captions and attached overlays must be composed for the final face position; camera movement is separate from graphic motion.",
+        "faster": "Use quick zooms and stepped pushes on the beats that build; keep the rest gentle.",
+        "slower": "Longer holds and more subtle reframes; a creep for one deliberate build.",
+        "sound": "Often keep the reframe silent. A quiet whoosh is justified only when the move itself needs emphasis.",
+        "verify": "Check eyes/headroom, gesturing hands, caption clearance and sharpness across the entire move.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Reframe for a new thought, important detail or emphasis in the delivery; do not zoom just because a timer elapsed. Motivated push: 0.14–0.28s; Settle: 0.05–0.12s; Performance hold: 0.60–1.80s; Return or cut: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "Often keep the reframe silent. A quiet whoosh is justified only when the move itself needs emphasis. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "background-article-cards",
+      "name": "Article cards placed in the background",
+      "visual_action": "The wall behind you fills with headline and post cards, the key word highlighted.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "beside",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure the wall plane; implement and verify tracking if the camera moves.",
+        "constraints": "Leave space beside or above the subject. Mirrors, windows and doorways can make a stable wall plane hard to measure. Keep type readable and source claims truthful."
+      },
+      "content_required": "Creator-supplied article images or truthful supplied text and screenshots.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "wall-articles",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Introduce each source when it supports the spoken claim, then emphasize the one being discussed.",
+        "phases": [
+          {
+            "action": "Source catch",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Land the real capture in the measured wall plane behind the subject."
+          },
+          {
+            "action": "Related arrivals",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Use this spacing only for sources belonging to the same beat; otherwise wait for each spoken cue."
+          },
+          {
+            "action": "Evidence hold",
+            "seconds": [
+              0.9,
+              2.0
+            ],
+            "instruction": "Focus one passage and keep it still long enough to read."
+          },
+          {
+            "action": "Group handoff",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Clear the related captures as a group or carry one source forward."
+          }
+        ],
+        "coordination": "Capture, shadow, highlight and wall perspective agree. Subject occlusion remains aligned to the original performance.",
+        "faster": "Use fewer sources and one clear passage; shorten arrival gaps, not proof reading time.",
+        "slower": "Leave more space between source introductions and extend the emphasized passage hold.",
+        "sound": "Small paper/card contacts at arrivals; avoid several simultaneous cues for a grouped reveal.",
+        "verify": "Inspect wall-plane tracking and readable evidence rather than treating source cards as decoration.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Introduce each source when it supports the spoken claim, then emphasize the one being discussed. Source catch: 0.12–0.24s; Related arrivals: 0.08–0.16s; Evidence hold: 0.90–2.00s; Group handoff: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "Small paper/card contacts at arrivals; avoid several simultaneous cues for a grouped reveal. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "forward-zoom-transition",
+      "name": "Forward zoom between two shots",
+      "visual_action": "The camera dives through you and comes out in the next shot.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 2,
+        "cutout": "clean",
+        "tracking": "Select a matching entry/exit region in each shot and author the transition across their cut.",
+        "constraints": "Use two adjacent shots with compatible positions and a plausible region to zoom through. Avoid cutting through a spoken word or promising hidden source detail."
+      },
+      "content_required": "Two creator-supplied shots and their canonical cut boundary.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "shot-transition",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Accelerate into a compatible detail at the outgoing thought and land the incoming shot on the next meaningful beat.",
+        "phases": [
+          {
+            "action": "Accelerate",
+            "seconds": [
+              0.1,
+              0.18
+            ],
+            "instruction": "Push toward the shared visual target; preserve direction and source detail."
+          },
+          {
+            "action": "Cross cut",
+            "seconds": [
+              0.03,
+              0.08
+            ],
+            "instruction": "Place the cut near peak movement with matched position/direction."
+          },
+          {
+            "action": "Land",
+            "seconds": [
+              0.1,
+              0.2
+            ],
+            "instruction": "Decelerate into a readable incoming crop without an unrelated bounce."
+          },
+          {
+            "action": "Read next shot",
+            "seconds": [
+              0.45,
+              1.2
+            ],
+            "instruction": "Let the new source establish itself before another camera move."
+          }
+        ],
+        "coordination": "Outgoing and incoming shots share a motivated target. Graphic scale and camera scale must not accidentally double.",
+        "faster": "Use the shortest legible accelerate/cut/land and avoid an extra transition tail.",
+        "slower": "Extend orienting time before/after the transition, not a blurry middle.",
+        "sound": "One short directional sweep through the cut, with an optional small landing; preserve continuous speech.",
+        "verify": "Inspect the frames around the cut for source mismatch, blur gaps, crop jumps and cut-off words.",
+        "construction_references": [
+          "Setup/references/motion-language/handoff-recipes.md"
+        ]
+      },
+      "timing": "Accelerate into a compatible detail at the outgoing thought and land the incoming shot on the next meaningful beat. Accelerate: 0.10–0.18s; Cross cut: 0.03–0.08s; Land: 0.10–0.20s; Read next shot: 0.45–1.20s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One short directional sweep through the cut, with an optional small landing; preserve continuous speech. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "repeated-subject-copies",
+      "name": "Multiple copies of the subject",
+      "visual_action": "More of you pop up beside you on the words, then sync up for the payoff.",
+      "footage": {
+        "shot": [
+          "wide"
+        ],
+        "camera": [
+          "still"
+        ],
+        "open_wall": "both",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Use registered subject masks and a stable room plane; manage foreground occlusion.",
+        "constraints": "A wide, stable shot needs clear space for the copies. Furniture edges and foreground overlaps must remain coherent. A close-up or freely moving camera needs another approach."
+      },
+      "content_required": "The creator’s own footage; any repeated performance stays recognizable as an edit.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "subject-copies",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Bring each extra performance copy in when the speaker names the related role, example or contrast.",
+        "phases": [
+          {
+            "action": "First copy",
+            "seconds": [
+              0.12,
+              0.22
+            ],
+            "instruction": "Catch a source-synchronous copy in a measured clear region."
+          },
+          {
+            "action": "Second copy",
+            "seconds": [
+              0.12,
+              0.22
+            ],
+            "instruction": "Use its own spoken cue, or a 0.08–0.16s offset only for a single grouped idea."
+          },
+          {
+            "action": "Read relation",
+            "seconds": [
+              0.55,
+              1.3
+            ],
+            "instruction": "Hold the arrangement without multiplying copies indefinitely."
+          },
+          {
+            "action": "Retire copies",
+            "seconds": [
+              0.1,
+              0.2
+            ],
+            "instruction": "Remove supporting copies together or in reverse order while keeping the primary subject."
+          }
+        ],
+        "coordination": "All copies use matched source/matte time. Their silhouettes and gestures need independent clearance.",
+        "faster": "Use fewer copies and short arrivals; do not speed up the original performance.",
+        "slower": "Space the named roles farther apart and hold the clear arrangement.",
+        "sound": "Light catches for intentional copy entrances, not sound for every gesture in each copy.",
+        "verify": "Check matching lips/hands and silhouette overlap at the widest gestures.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Bring each extra performance copy in when the speaker names the related role, example or contrast. First copy: 0.12–0.22s; Second copy: 0.12–0.22s; Read relation: 0.55–1.30s; Retire copies: 0.10–0.20s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "Light catches for intentional copy entrances, not sound for every gesture in each copy. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "background-media-grid",
+      "name": "A grid of media behind the subject",
+      "visual_action": "Your reel covers become a grid on the wall behind you.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium"
+        ],
+        "camera": [
+          "still",
+          "drifting"
+        ],
+        "open_wall": "above",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure the wall plane, subject and foreground furniture; track only if implemented and verified.",
+        "constraints": "Use enough visible wall for readable media. Patterned walls, same-colored furniture and moving footage may need manual masks or a different composition."
+      },
+      "content_required": "Creator-owned media covers or images.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "media-grid",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Reveal supporting media on the sentence it explains; do not populate an unrelated decorative wall.",
+        "phases": [
+          {
+            "action": "Leading tile",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Catch the most relevant real media tile first."
+          },
+          {
+            "action": "Group build",
+            "seconds": [
+              0.06,
+              0.12
+            ],
+            "instruction": "Stagger related tiles by this offset; separate thoughts need separate spoken anchors."
+          },
+          {
+            "action": "View media",
+            "seconds": [
+              0.7,
+              1.6
+            ],
+            "instruction": "Hold the grid or focus one tile while footage plays at the intended source speed."
+          },
+          {
+            "action": "Focus or clear",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Promote a tile or clear the group toward the next attention target."
+          }
+        ],
+        "coordination": "Source time continues inside tiles; wall plane and subject occlusion remain stable while containers move.",
+        "faster": "Reduce tile count and shorten the group build; keep useful footage long enough to see.",
+        "slower": "Hold fewer larger tiles longer rather than slowing every tile entrance.",
+        "sound": "A single grouped catch or a quiet short sequence; avoid one loud cue per tile.",
+        "verify": "Inspect actual media, tile readability, subject overlap and continuity into a promoted tile.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Reveal supporting media on the sentence it explains; do not populate an unrelated decorative wall. Leading tile: 0.12–0.24s; Group build: 0.06–0.12s; View media: 0.70–1.60s; Focus or clear: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "A single grouped catch or a quiet short sequence; avoid one loud cue per tile. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "subject-over-interface",
+      "name": "Subject in front of an app screen",
+      "visual_action": "An app screen fills the frame and you stand in front of it.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium"
+        ],
+        "camera": [
+          "still",
+          "drifting"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Align the subject cutout with the composed interface; treat any source camera motion independently.",
+        "constraints": "Keep the subject silhouette intact and the interface readable. Protect face, hands and caption space; do not invent app behavior or proof."
+      },
+      "content_required": "Creator-supplied screen recording, screenshot or clearly illustrative interface.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "cutout-interface",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Establish the actual interface on the relevant instruction, then place the speaker where controls remain visible.",
+        "phases": [
+          {
+            "action": "Interface reveal",
+            "seconds": [
+              0.14,
+              0.28
+            ],
+            "instruction": "Replace the room with the real interface while keeping the foreground source aligned."
+          },
+          {
+            "action": "Subject placement",
+            "seconds": [
+              0.16,
+              0.3
+            ],
+            "instruction": "Move the person into the agreed area; overlap the reveal as one composed action."
+          },
+          {
+            "action": "Explain and operate",
+            "seconds": [
+              0.8,
+              2.0
+            ],
+            "instruction": "Hold through the actual operation and readable result; extend as the explanation needs."
+          },
+          {
+            "action": "Return or continue",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Restore source context or carry the interface into the next operation."
+          }
+        ],
+        "coordination": "Subject/source time stays continuous. Place important controls outside body and caption lanes.",
+        "faster": "Use a direct interface reveal and one subject placement; skip decorative pointer travel.",
+        "slower": "Extend the operation/result hold and keep the subject quiet rather than floating continuously.",
+        "sound": "Preserve real interface clicks; one transition catch may be enough.",
+        "verify": "Inspect matte edges, control occlusion, actual operation and source-time continuity.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Establish the actual interface on the relevant instruction, then place the speaker where controls remain visible. Interface reveal: 0.14–0.28s; Subject placement: 0.16–0.30s; Explain and operate: 0.80–2.00s; Return or continue: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "Preserve real interface clicks; one transition catch may be enough. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "stacked-data-panels",
+      "name": "Data panels above a video window",
+      "visual_action": "Data cards with racing bars stack above you, you sit in a window below.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure head position and panel space; animate data and the source window as separate layers.",
+        "constraints": "Use one clearly visible speaker. Fit the number of panels to the frame and reading time. Avoid enlarging a distant speaker until soft, or treating guessed values as facts."
+      },
+      "content_required": "Creator-supplied figures and labels with their meaning and source.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "ranking-bars",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Name the comparison first; start the change on the spoken value or change in rank.",
+        "phases": [
+          {
+            "action": "Establish labels",
+            "seconds": [
+              0.15,
+              0.28
+            ],
+            "instruction": "Catch the labels and shared baseline as a coherent group."
+          },
+          {
+            "action": "Change values",
+            "seconds": [
+              0.3,
+              0.65
+            ],
+            "instruction": "Animate bar length and number from the same interpolated data."
+          },
+          {
+            "action": "Reorder",
+            "seconds": [
+              0.14,
+              0.28
+            ],
+            "instruction": "Move ranks as values cross; this overlaps the data change instead of adding dead time."
+          },
+          {
+            "action": "Read outcome",
+            "seconds": [
+              0.65,
+              1.4
+            ],
+            "instruction": "Hold the final order. Hand the winning row or result to the next thought in 0.10–0.18s."
+          }
+        ],
+        "coordination": "A shared data clock drives numbers, lengths and ranks. Layer arrivals must not imply unsupported intermediate values.",
+        "faster": "Remove decorative pre-builds and shorten interpolation; preserve the actual overtake and final values.",
+        "slower": "Pause on the initial and final comparisons, or split meaningful changes onto their spoken clauses.",
+        "sound": "One restrained change or landing cue for the decisive rank change; do not tick every numeric increment.",
+        "verify": "Verify the crossing frame, shared scale and complete final labels; a smoother animation cannot change the data.",
+        "construction_references": [
+          "Setup/references/motion-language/sequence-recipes.md"
+        ]
+      },
+      "timing": "Name the comparison first; start the change on the spoken value or change in rank. Establish labels: 0.15–0.28s; Change values: 0.30–0.65s; Reorder: 0.14–0.28s; Read outcome: 0.65–1.40s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One restrained change or landing cue for the decisive rank change; do not tick every numeric increment. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "body-attached-label",
+      "name": "A label attached to a moving subject",
+      "visual_action": "A tag glued to your cap or chest that moves, tilts and scales with you.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure a head, chest or clothing anchor through consecutive frames; author position, scale and rotation from that evidence.",
+        "constraints": "Choose an anchor that stays visible. Hands, hoods, hair, large turns and multiple people may obscure it. Inspect slips in motion instead of assuming a face tracker is included."
+      },
+      "content_required": "Creator-selected label text and footage with a usable anchor.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "body-label",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Catch the label when the object or feature is named; continue following its measured motion during the hold.",
+        "phases": [
+          {
+            "action": "Label catch",
+            "seconds": [
+              0.1,
+              0.2
+            ],
+            "instruction": "Reveal a complete label in a clear position."
+          },
+          {
+            "action": "Connector",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Draw a leader toward the actual tracked endpoint, slightly behind or with the label catch."
+          },
+          {
+            "action": "Tracked hold",
+            "seconds": [
+              0.65,
+              1.5
+            ],
+            "instruction": "Keep tracking while the speaker explains; freeze neither the endpoint nor source."
+          },
+          {
+            "action": "Release",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Clear before the target leaves or occludes, unless the authored occlusion behavior is reliable."
+          }
+        ],
+        "coordination": "Anchor translation/scale/rotation to measured features; keep the label readable and connector length responsive.",
+        "faster": "Reveal label and leader together and remove decorative travel; retain a useful tracked hold.",
+        "slower": "Extend the tracked explanation; use less label travel rather than lagging behind the target.",
+        "sound": "One light label/contact cue; tracking itself is silent.",
+        "verify": "Check rapid movement, temporary occlusion and the last visible frame for slips or wrong attachment.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Catch the label when the object or feature is named; continue following its measured motion during the hold. Label catch: 0.10–0.20s; Connector: 0.08–0.16s; Tracked hold: 0.65–1.50s; Release: 0.08–0.16s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One light label/contact cue; tracking itself is silent. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "isolated-subject-light",
+      "name": "A lit subject against a darker room",
+      "visual_action": "The room goes dark and out of focus, you stay lit, the key words land big, the lights come back up.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Match source-frame masks and any subject-following light movement.",
+        "constraints": "Use a clean subject cutout and protect skin and hair. Background brightness, cramped framing and large gestures can limit separation. Avoid flashing exposure or haloed edges."
+      },
+      "content_required": "The creator’s footage and selected emphasis words.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "subject-light",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Shift attention when the key idea is spoken, preserving the person’s natural exposure.",
+        "phases": [
+          {
+            "action": "Attention shift",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Dim or quiet the room behind the source-matched foreground, not the face."
+          },
+          {
+            "action": "Keyword catch",
+            "seconds": [
+              0.1,
+              0.18
+            ],
+            "instruction": "If used, reveal the complete rear keyword on its own spoken emphasis; overlap only when readable."
+          },
+          {
+            "action": "Emphasis hold",
+            "seconds": [
+              0.55,
+              1.3
+            ],
+            "instruction": "Hold the exposure and keyword steady through the point."
+          },
+          {
+            "action": "Restore",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Restore the room on the release or next thought without an exposure flash."
+          }
+        ],
+        "coordination": "Foreground remains source-matched; background grade and rear text share the composition, not the face exposure.",
+        "faster": "Use one short room shift and one word catch; remove extra pulses.",
+        "slower": "Extend the held emphasis, with a gentler exposure difference if fitting; do not darken the subject.",
+        "sound": "Often no sound is needed for a subtle light shift; a quiet emphasis cue can accompany the keyword.",
+        "verify": "Check skin/hair continuity, matte seams and exposure restoration on encoded frames.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Shift attention when the key idea is spoken, preserving the person’s natural exposure. Attention shift: 0.12–0.24s; Keyword catch: 0.10–0.18s; Emphasis hold: 0.55–1.30s; Restore: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "Often no sound is needed for a subtle light shift; a quiet emphasis cue can accompany the keyword. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "paused-frame-annotations",
+      "name": "Labels on a paused video frame",
+      "visual_action": "The picture freezes while you keep talking, tagged lines point at you.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure anchors on the selected held frame; keep label connectors registered.",
+        "constraints": "Choose a sharp frame without a blink or obstructed face. Leave enough space and reading time for each label; remove labels that cannot fit clearly."
+      },
+      "content_required": "The creator’s footage, chosen hold moment and label text.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "freeze-annotations",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Freeze a sharp meaningful source frame on the detail being explained while the spoken explanation continues.",
+        "phases": [
+          {
+            "action": "Freeze",
+            "seconds": [
+              0.03,
+              0.07
+            ],
+            "instruction": "Select the exact source frame and hold it without a dissolve to a different pose."
+          },
+          {
+            "action": "Annotate",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Draw a leader or mark, then catch the complete label; offset related marks by 0.06–0.12s."
+          },
+          {
+            "action": "Explain detail",
+            "seconds": [
+              0.8,
+              1.8
+            ],
+            "instruction": "Keep the frame and labels still for the sentence; extend for actual reading."
+          },
+          {
+            "action": "Resume",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Clear marks and resume/cut deliberately, preserving the approved voice and source timing."
+          }
+        ],
+        "coordination": "All marks attach to the exact frozen frame. Voice continues unless a specific audio pause is planned.",
+        "faster": "Use one meaningful annotation and a shorter hold; keep the explanation understandable.",
+        "slower": "Hold the detail longer and introduce marks on their spoken names.",
+        "sound": "A short freeze catch is optional, with a pen cue for the actual mark; do not mute speech or add a fake glitch.",
+        "verify": "Check the frozen frame is sharp, the annotation points at the real detail and resumption does not duplicate a word.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Freeze a sharp meaningful source frame on the detail being explained while the spoken explanation continues. Freeze: 0.03–0.07s; Annotate: 0.12–0.24s; Explain detail: 0.80–1.80s; Resume: 0.08–0.16s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "A short freeze catch is optional, with a pen cue for the actual mark; do not mute speech or add a fake glitch. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "step-by-step-list",
+      "name": "A list that checks off with speech",
+      "visual_action": "A card builds on the wall and each step ticks as you say it.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Place the card in available screen space or on a measured room plane; keep the chosen anchor consistent.",
+        "constraints": "Fit only readable items. A moving room may require a tracked plane or an explicitly screen-space card; there is no automatic fallback until authored."
+      },
+      "content_required": "The creator’s actual steps, aligned to the transcript.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "checklist",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Introduce each item with its spoken instruction; check it only when its completion is actually stated or shown.",
+        "phases": [
+          {
+            "action": "Item catch",
+            "seconds": [
+              0.1,
+              0.2
+            ],
+            "instruction": "Bring the current complete instruction into the list."
+          },
+          {
+            "action": "Completion mark",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Draw the check on the completion cue, not automatically at item arrival."
+          },
+          {
+            "action": "Read current step",
+            "seconds": [
+              0.45,
+              1.0
+            ],
+            "instruction": "Keep earlier steps quiet while the current step is explained."
+          },
+          {
+            "action": "Summary handoff",
+            "seconds": [
+              0.55,
+              1.1
+            ],
+            "instruction": "Hold the completed list; promote the outcome or clear the group in 0.10–0.18s."
+          }
+        ],
+        "coordination": "Current item leads; checkmarks, completion state and actual operation must agree.",
+        "faster": "Reduce travel and gaps between named steps; do not pre-check unfinished work.",
+        "slower": "Let each instruction hold longer and separate completion from introduction when the explanation does.",
+        "sound": "A restrained check/contact at completion, not another loud cue on every text appearance.",
+        "verify": "Check item onsets, actual completion triggers and final list readability.",
+        "construction_references": [
+          "Setup/references/motion-language/sequence-recipes.md"
+        ]
+      },
+      "timing": "Introduce each item with its spoken instruction; check it only when its completion is actually stated or shown. Item catch: 0.10–0.20s; Completion mark: 0.08–0.16s; Read current step: 0.45–1.00s; Summary handoff: 0.55–1.10s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "A restrained check/contact at completion, not another loud cue on every text appearance. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "tracked-connector-labels",
+      "name": "Labels connected to moving anchor points",
+      "visual_action": "Cards tied to you by lines that stretch and swing as you move.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure visible head, chest, shoulder or hand anchors and keep line ends attached through motion.",
+        "constraints": "Allow clear space for the cards. Occluded hands, ambiguous silhouettes or multiple people require another anchor or a simpler treatment. Inspect connector movement and text readability."
+      },
+      "content_required": "Creator-selected labels and usable anchor footage.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "tracked-connectors",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Catch the label when the object or feature is named; continue following its measured motion during the hold.",
+        "phases": [
+          {
+            "action": "Label catch",
+            "seconds": [
+              0.1,
+              0.2
+            ],
+            "instruction": "Reveal a complete label in a clear position."
+          },
+          {
+            "action": "Connector",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Draw a leader toward the actual tracked endpoint, slightly behind or with the label catch."
+          },
+          {
+            "action": "Tracked hold",
+            "seconds": [
+              0.65,
+              1.5
+            ],
+            "instruction": "Keep tracking while the speaker explains; freeze neither the endpoint nor source."
+          },
+          {
+            "action": "Release",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Clear before the target leaves or occludes, unless the authored occlusion behavior is reliable."
+          }
+        ],
+        "coordination": "Anchor translation/scale/rotation to measured features; keep the label readable and connector length responsive.",
+        "faster": "Reveal label and leader together and remove decorative travel; retain a useful tracked hold.",
+        "slower": "Extend the tracked explanation; use less label travel rather than lagging behind the target.",
+        "sound": "One light label/contact cue; tracking itself is silent.",
+        "verify": "Check rapid movement, temporary occlusion and the last visible frame for slips or wrong attachment.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Catch the label when the object or feature is named; continue following its measured motion during the hold. Label catch: 0.10–0.20s; Connector: 0.08–0.16s; Tracked hold: 0.65–1.50s; Release: 0.08–0.16s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One light label/contact cue; tracking itself is silent. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "rolling-number-display",
+      "name": "Digits rolling to a number",
+      "visual_action": "Numbers roll up digit by digit like a mileage counter.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Screen-space digits need no subject tracker; keep all digit masks and columns registered.",
+        "constraints": "Use truthful values. Match the time needed to read the final number and avoid making decorative digits look like measured performance."
+      },
+      "content_required": "The creator’s supplied number, unit and context.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "odometer",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Start a numeric change on the stated amount/change; land on the declared final value as the result is spoken.",
+        "phases": [
+          {
+            "action": "Establish unit",
+            "seconds": [
+              0.12,
+              0.22
+            ],
+            "instruction": "Show the unit and starting value without rolling every column."
+          },
+          {
+            "action": "Roll changed digits",
+            "seconds": [
+              0.24,
+              0.55
+            ],
+            "instruction": "Move only columns whose values change; align carries to the shared numeric state."
+          },
+          {
+            "action": "Final catch",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Brake into the exact value; use at most a small finite overshoot if appropriate."
+          },
+          {
+            "action": "Read number",
+            "seconds": [
+              0.6,
+              1.3
+            ],
+            "instruction": "Hold the number and unit still; clear or carry them in 0.10–0.18s."
+          }
+        ],
+        "coordination": "All digit columns and any supporting bar read the same numeric value, with tabular widths.",
+        "faster": "Reduce intermediate values and roll travel; preserve exact start/end and the readable final unit.",
+        "slower": "Hold meaningful intermediate values and final amount longer; avoid endless rolling.",
+        "sound": "One restrained landing or a short roll texture; do not sound every intermediate numeral.",
+        "verify": "Inspect carry frames and final digits for clipping, incorrect values and a late extra roll.",
+        "construction_references": [
+          "Setup/references/motion-language/contact-recipes.md"
+        ]
+      },
+      "timing": "Start a numeric change on the stated amount/change; land on the declared final value as the result is spoken. Establish unit: 0.12–0.22s; Roll changed digits: 0.24–0.55s; Final catch: 0.08–0.16s; Read number: 0.60–1.30s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One restrained landing or a short roll texture; do not sound every intermediate numeral. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "comparison-wipe",
+      "name": "A wipe between two versions",
+      "visual_action": "A wipe line sweeps across your raw clip to reveal the edited version.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Register both versions to the same source frames and author the comparison boundary.",
+        "constraints": "Use matching takes, frame timing and crop so the wipe compares the intended change. Give the reveal a readable result; do not hide a different shot or speed behind it."
+      },
+      "content_required": "Matching original and edited versions supplied or produced in the same project.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "before-after-slider",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Reveal the changed side on the spoken comparison, after the viewer can identify the original.",
+        "phases": [
+          {
+            "action": "Orient",
+            "seconds": [
+              0.25,
+              0.55
+            ],
+            "instruction": "Show the original source with a clear label before moving the divider."
+          },
+          {
+            "action": "Compare",
+            "seconds": [
+              0.18,
+              0.38
+            ],
+            "instruction": "Move the clipping edge and handle together to the meaningful comparison point."
+          },
+          {
+            "action": "Read result",
+            "seconds": [
+              0.6,
+              1.4
+            ],
+            "instruction": "Hold both sides or the resolved result while the comparison is explained."
+          },
+          {
+            "action": "Release",
+            "seconds": [
+              0.1,
+              0.18
+            ],
+            "instruction": "Complete the wipe or cut to the next shot; one reverse is optional only when it explains something."
+          }
+        ],
+        "coordination": "Both sources use the same moment, crop and baseline. Labels remain still while the divider travels.",
+        "faster": "Use one short pass with no idle reverse; keep the changed detail visible.",
+        "slower": "Extend the side-by-side hold; use a longer sweep only when the viewer needs to follow a spatial change.",
+        "sound": "A quiet swipe follows the moving edge; no impact unless the handle visibly stops against a limit.",
+        "verify": "Inspect the moving seam, source-time match and result at phone size. Do not reveal a mismatched frame.",
+        "construction_references": [
+          "Setup/references/motion-language/handoff-recipes.md"
+        ]
+      },
+      "timing": "Reveal the changed side on the spoken comparison, after the viewer can identify the original. Orient: 0.25–0.55s; Compare: 0.18–0.38s; Read result: 0.60–1.40s; Release: 0.10–0.18s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "A quiet swipe follows the moving edge; no impact unless the handle visibly stops against a limit. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "animated-line-chart",
+      "name": "A chart drawing beside the subject",
+      "visual_action": "A line chart draws on the wall behind you and kicks up on your word.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium"
+        ],
+        "camera": [
+          "still",
+          "drifting"
+        ],
+        "open_wall": "both",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Use a stable screen-space chart or a measured wall plane; verify any tracking on moving footage.",
+        "constraints": "Leave room for readable labels and the final value. Moving or textureless backgrounds can break wall attachment. Keep gestures and captions clear of the important result."
+      },
+      "content_required": "Creator-supplied data and labels; label illustrative charts clearly.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "stat-chart",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Establish the axis and unit before the spoken trend; reveal the event label when the cursor reaches that data point.",
+        "phases": [
+          {
+            "action": "Orient chart",
+            "seconds": [
+              0.15,
+              0.3
+            ],
+            "instruction": "Show baseline, scale and unit as a clear frame."
+          },
+          {
+            "action": "Trace change",
+            "seconds": [
+              0.35,
+              0.8
+            ],
+            "instruction": "Drive visible line, cursor and numeric value from the same data sample."
+          },
+          {
+            "action": "Event emphasis",
+            "seconds": [
+              0.1,
+              0.2
+            ],
+            "instruction": "Catch the event label at the actual crossing; overlap it with the trace only if clear."
+          },
+          {
+            "action": "Read result",
+            "seconds": [
+              0.7,
+              1.5
+            ],
+            "instruction": "Hold the final point and unit; hand the endpoint to the next idea in 0.10–0.18s."
+          }
+        ],
+        "coordination": "Cursor, line and value share one clock. The event label follows its point, not a separate decorative delay.",
+        "faster": "Use fewer meaningful plotted points or a shorter trace; keep scale, event and final value legible.",
+        "slower": "Pause at a meaningful turning point and extend final reading time; do not turn the whole scene into a slow line draw.",
+        "sound": "A restrained trace texture or one event tick; avoid constant numeric chatter under speech.",
+        "verify": "Check interpolated samples, event crossing, scale and final hold together.",
+        "construction_references": [
+          "Setup/references/motion-language/sequence-recipes.md"
+        ]
+      },
+      "timing": "Establish the axis and unit before the spoken trend; reveal the event label when the cursor reaches that data point. Orient chart: 0.15–0.30s; Trace change: 0.35–0.80s; Event emphasis: 0.10–0.20s; Read result: 0.70–1.50s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "A restrained trace texture or one event tick; avoid constant numeric chatter under speech. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "typed-comment-and-reply",
+      "name": "A typed comment followed by a reply",
+      "visual_action": "The comment keyword types itself, posts, and your reply with the link lands.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure clear layout space; use a subject mask only when the scene needs it.",
+        "constraints": "Keep the interaction readable and away from the face. Allow time for typing, posting and the reply. Do not imply that an invented commenter or message is real."
+      },
+      "content_required": "The creator’s intended keyword and reply; a clearly illustrative placeholder identity.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "comment",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Introduce the actual question on its spoken setup; bring in the reply when the answer begins.",
+        "phases": [
+          {
+            "action": "Question catch",
+            "seconds": [
+              0.12,
+              0.22
+            ],
+            "instruction": "Land a clear bubble and establish who is speaking."
+          },
+          {
+            "action": "Finite typing",
+            "seconds": [
+              0.35,
+              0.9
+            ],
+            "instruction": "Type a short question, or show a longer question as a complete phrase; allow reading before reply."
+          },
+          {
+            "action": "Reply catch",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Move the question aside as the reply arrives; a 0.08–0.18s conversational gap is optional."
+          },
+          {
+            "action": "Read exchange",
+            "seconds": [
+              0.7,
+              1.6
+            ],
+            "instruction": "Hold the complete reply through the answer, then clear in 0.10–0.20s."
+          }
+        ],
+        "coordination": "Question reflow and reply arrival belong to the same exchange; neither should cover the other mid-catch.",
+        "faster": "Show the question as a phrase and bring the reply on the answer; cut decorative typing.",
+        "slower": "Extend question/reply reading holds; do not force a long fake typing wait.",
+        "sound": "A few quiet typing taps are optional; one soft reply contact is usually enough.",
+        "verify": "Check complete question before reply, attribution and readable final exchange.",
+        "construction_references": [
+          "Setup/references/motion-language/sequence-recipes.md"
+        ]
+      },
+      "timing": "Introduce the actual question on its spoken setup; bring in the reply when the answer begins. Question catch: 0.12–0.22s; Finite typing: 0.35–0.90s; Reply catch: 0.12–0.24s; Read exchange: 0.70–1.60s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "A few quiet typing taps are optional; one soft reply contact is usually enough. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "subject-over-supporting-media",
+      "name": "A subject over supporting pictures or video",
+      "visual_action": "You are cut out and shrunk to the bottom of the frame, and the whole screen behind you becomes the thing you are talking about.",
+      "footage": {
+        "shot": [
+          "medium",
+          "wide"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Measure the full subject bounds and align the cutout with the source frames.",
+        "constraints": "Keep enough visible body to avoid an awkward crop. Inspect hair and hands against the replacement background. Do not enlarge the subject beyond useful source detail."
+      },
+      "content_required": "Creator-supplied supporting pictures or video, stored with the project assets.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "cutout-broll",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Cut or reveal the relevant supporting media when the explanation calls for it, preserving the primary voice.",
+        "phases": [
+          {
+            "action": "Media change",
+            "seconds": [
+              0.1,
+              0.24
+            ],
+            "instruction": "Reveal the actual supplied clip, or make a direct cut when that is clearer."
+          },
+          {
+            "action": "Subject placement",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Fit the source-synchronous foreground to a clear region with gesture clearance."
+          },
+          {
+            "action": "Watch supporting clip",
+            "seconds": [
+              0.8,
+              2.2
+            ],
+            "instruction": "Let the clip demonstrate its point; extend for an operation, reduce for a brief detail."
+          },
+          {
+            "action": "Return or handoff",
+            "seconds": [
+              0.1,
+              0.22
+            ],
+            "instruction": "Carry the detail or return to the original shot without a performance-time jump."
+          }
+        ],
+        "coordination": "B-roll source start, person timing and gesture bounds are authored together. Supporting media audio follows the actual audio plan.",
+        "faster": "Use a direct cut and one strong detail; do not speed up source B-roll without a reason.",
+        "slower": "Extend the demonstrative clip and keep the cutout stable; let the source action determine the hold.",
+        "sound": "Use useful recorded media sound if agreed; keep the main voice dominant and avoid a mandatory whoosh on every cut.",
+        "verify": "Inspect media relevance, real action completion, matte edges and the return to the person.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Cut or reveal the relevant supporting media when the explanation calls for it, preserving the primary voice. Media change: 0.10–0.24s; Subject placement: 0.12–0.24s; Watch supporting clip: 0.80–2.20s; Return or handoff: 0.10–0.22s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "Use useful recorded media sound if agreed; keep the main voice dominant and avoid a mandatory whoosh on every cut. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "struck-through-label-sequence",
+      "name": "Labels crossed out and moved away",
+      "visual_action": "Name tiles slam onto the wall behind you one per word, each gets struck out and knocked away; receipts can then stack up with a running total.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium"
+        ],
+        "camera": [
+          "still",
+          "drifting"
+        ],
+        "open_wall": "beside",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Place labels in clear screen space or on a measured plane; couple each strike to its target.",
+        "constraints": "Allow clear room beside the subject for labels and any truthful total. Keep strike, impact and departure connected; moving-camera room attachment requires actual tracking."
+      },
+      "content_required": "Creator-supplied labels; real figures or receipts only when provided.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "icons",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Catch each named option, then strike that specific option when the speaker rejects or changes it.",
+        "phases": [
+          {
+            "action": "Label catch",
+            "seconds": [
+              0.1,
+              0.2
+            ],
+            "instruction": "Land a complete icon/label and establish its target bounds."
+          },
+          {
+            "action": "Strike",
+            "seconds": [
+              0.08,
+              0.16
+            ],
+            "instruction": "Draw across the exact target on the rejection cue."
+          },
+          {
+            "action": "Recoil",
+            "seconds": [
+              0.06,
+              0.14
+            ],
+            "instruction": "Give the struck object a small material-appropriate response, then stop."
+          },
+          {
+            "action": "Read and clear",
+            "seconds": [
+              0.35,
+              0.8
+            ],
+            "instruction": "Leave the rejection readable; clear or replace in 0.08–0.16s before the next option."
+          }
+        ],
+        "coordination": "The strike follows the target geometry and its recoil. Only the rejected tile should react.",
+        "faster": "Use catch/strike on adjacent meaningful beats with smaller travel; preserve a readable rejected state.",
+        "slower": "Separate option introduction and rejection with a longer still hold, without making the strike crawl.",
+        "sound": "One dry strike/contact, with an optional soft catch; do not add an unrelated explosion.",
+        "verify": "Check strike alignment, exact rejection timing and whether the label can be read before it leaves.",
+        "construction_references": [
+          "Setup/references/motion-language/contact-recipes.md"
+        ]
+      },
+      "timing": "Catch each named option, then strike that specific option when the speaker rejects or changes it. Label catch: 0.10–0.20s; Strike: 0.08–0.16s; Recoil: 0.06–0.14s; Read and clear: 0.35–0.80s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One dry strike/contact, with an optional soft catch; do not add an unrelated explosion. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "interface-heat-and-fragments",
+      "name": "An interface heating up and breaking apart",
+      "visual_action": "A video-editing timeline assembles in front of you, overheats, catches fire on your word and crumbles into embers.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Place the interface as a coherent screen-space or measured scene object; its pieces share geometry and momentum.",
+        "constraints": "Leave room around the subject and time for heat, contact, breakup and the result. Couple lighting, surface change and sound to the action; do not cover essential speech captions."
+      },
+      "content_required": "A creator-relevant interface or clearly illustrative editing timeline.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "interface-burn",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Establish the recognizable interface before the spoken breaking/failure point; let the transformation occur on that point.",
+        "phases": [
+          {
+            "action": "Recognize source",
+            "seconds": [
+              0.4,
+              0.9
+            ],
+            "instruction": "Hold a coherent supplied interface or capture before damaging it."
+          },
+          {
+            "action": "Heat and fail",
+            "seconds": [
+              0.18,
+              0.35
+            ],
+            "instruction": "Build heat into actual edge/alpha loss, not a detached orange overlay."
+          },
+          {
+            "action": "Fragment and cool",
+            "seconds": [
+              0.25,
+              0.55
+            ],
+            "instruction": "Release fragments from the source geometry; continue momentum and reduce energy/heat."
+          },
+          {
+            "action": "Clear result",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Remove debris or carry a surviving piece toward the next idea without a long dead tail."
+          }
+        ],
+        "coordination": "Heat, char, alpha loss and fragments share source geometry. Fragment motion continues from the failure instead of restarting.",
+        "faster": "Shorten the heat onset and debris tail; preserve an identifiable source and coherent fracture.",
+        "slower": "Extend the intact-source and aftermath holds; keep the destructive action finite.",
+        "sound": "A restrained heat/crackle build, a single failure contact, then a short decaying tail; protect speech.",
+        "verify": "Inspect pre-failure readability, source-attached damage, fragment origins and clean alpha at the end.",
+        "construction_references": [
+          "Setup/references/motion-language/handoff-recipes.md"
+        ]
+      },
+      "timing": "Establish the recognizable interface before the spoken breaking/failure point; let the transformation occur on that point. Recognize source: 0.40–0.90s; Heat and fail: 0.18–0.35s; Fragment and cool: 0.25–0.55s; Clear result: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "A restrained heat/crackle build, a single failure contact, then a short decaying tail; protect speech. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "background-dim-and-keyword",
+      "name": "A darker room with an emphasized word",
+      "visual_action": "The room dims on your line while you stay lit, the punch word slams in behind your head, and the lights snap back on the next line.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "clean",
+        "tracking": "Match the subject mask to the source and keep the chosen word plane consistent.",
+        "constraints": "Protect subject edges and skin while dimming the room. Leave space for readable type and avoid a redundant lighting change when the original room is already dark."
+      },
+      "content_required": "The creator’s footage and exact chosen word from the transcript.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "subject-light",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Shift attention when the key idea is spoken, preserving the person’s natural exposure.",
+        "phases": [
+          {
+            "action": "Attention shift",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Dim or quiet the room behind the source-matched foreground, not the face."
+          },
+          {
+            "action": "Keyword catch",
+            "seconds": [
+              0.1,
+              0.18
+            ],
+            "instruction": "If used, reveal the complete rear keyword on its own spoken emphasis; overlap only when readable."
+          },
+          {
+            "action": "Emphasis hold",
+            "seconds": [
+              0.55,
+              1.3
+            ],
+            "instruction": "Hold the exposure and keyword steady through the point."
+          },
+          {
+            "action": "Restore",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Restore the room on the release or next thought without an exposure flash."
+          }
+        ],
+        "coordination": "Foreground remains source-matched; background grade and rear text share the composition, not the face exposure.",
+        "faster": "Use one short room shift and one word catch; remove extra pulses.",
+        "slower": "Extend the held emphasis, with a gentler exposure difference if fitting; do not darken the subject.",
+        "sound": "Often no sound is needed for a subtle light shift; a quiet emphasis cue can accompany the keyword.",
+        "verify": "Check skin/hair continuity, matte seams and exposure restoration on encoded frames.",
+        "construction_references": [
+          "Setup/references/motion-language/layout-recipes.md"
+        ]
+      },
+      "timing": "Shift attention when the key idea is spoken, preserving the person’s natural exposure. Attention shift: 0.12–0.24s; Keyword catch: 0.10–0.18s; Emphasis hold: 0.55–1.30s; Restore: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "Often no sound is needed for a subtle light shift; a quiet emphasis cue can accompany the keyword. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    },
+    {
+      "key": "video-to-interface-reveal",
+      "name": "A video becoming part of an app view",
+      "visual_action": "The live video shrinks into a card inside an app window: a checklist of the real edit ticks off, the shot timeline plays, a counter rolls up to the number you say.",
+      "footage": {
+        "shot": [
+          "wide",
+          "medium",
+          "close"
+        ],
+        "camera": [
+          "still",
+          "drifting",
+          "moving"
+        ],
+        "open_wall": "none",
+        "segments": 1,
+        "cutout": "none",
+        "tracking": "The whole source frame becomes a media panel; keep its crop, interface and label geometry coordinated.",
+        "constraints": "Fit controls around the important source content. Do not cover a face with a panel edge or imply unshown editing features are real. Give the reveal time to become readable."
+      },
+      "content_required": "The current video plus the creator’s real steps or an explicitly illustrative interface.",
+      "implementation_status": "editable-component",
+      "build_note": "Select through scripts/effects.py and design.effects. Read the complete card in recipes/effects-catalog.json; source-fit assets and actual encoded review remain required.",
+      "component": "interface-reveal",
+      "pacing": {
+        "basis": "Authored starting ranges informed by Motion Language. Adapt to the actual speech, source and creator direction; these are not measured durations for every effect or automatic runtime settings.",
+        "trigger": "Make the currently playing picture become the interface preview on the spoken shift into editing or demonstration.",
+        "phases": [
+          {
+            "action": "Picture becomes preview",
+            "seconds": [
+              0.18,
+              0.35
+            ],
+            "instruction": "Move the same playing source into its measured screen region."
+          },
+          {
+            "action": "Interface builds",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Reveal the surrounding workspace; related controls may follow at 0.04–0.08s offsets."
+          },
+          {
+            "action": "Read workspace",
+            "seconds": [
+              0.6,
+              1.4
+            ],
+            "instruction": "Keep the preview playing and let the actual relevant operation be understood."
+          },
+          {
+            "action": "Continue or return",
+            "seconds": [
+              0.12,
+              0.24
+            ],
+            "instruction": "Carry the viewport into the next operation or restore the source without resetting media time."
+          }
+        ],
+        "coordination": "Source frame/time survives the transform; preview region and interface frame remain registered.",
+        "faster": "Let picture and shell resolve as one short action, with fewer decorative controls.",
+        "slower": "Extend the settled workspace/operation hold rather than slowing the picture into a floating postcard.",
+        "sound": "One container catch with actual operation sounds; do not replace continuous source audio with a transition sweep.",
+        "verify": "Check the last full-frame image and first preview image are the same source moment and the interface is real/readable.",
+        "construction_references": [
+          "Setup/references/motion-language/handoff-recipes.md"
+        ]
+      },
+      "timing": "Make the currently playing picture become the interface preview on the spoken shift into editing or demonstration. Picture becomes preview: 0.18–0.35s; Interface builds: 0.12–0.24s; Read workspace: 0.60–1.40s; Continue or return: 0.12–0.24s. Ranges are adjustable authoring guidance; reading holds follow the actual thought. See pacing for coordination and faster/slower choices.",
+      "sound": "One container catch with actual operation sounds; do not replace continuous source audio with a transition sweep. Trim leading silence, align to visible action, keep speech primary and listen to the exact export."
+    }
+  ],
+  "local_tools": {
+    "motion": "workflows/motion-language/motion.js",
+    "frame_inspection": "scripts/inspect-frames.py",
+    "render": "scripts/render.sh",
+    "assembly": "scripts/video-build.py",
+    "masking": "scripts/remove-background-safe.sh",
+    "audio": "scripts/audio.py",
+    "composition_contract": "references/hyperframes.md",
+    "craft": "references/motion-language.md",
+    "construction_examples": "references/motion-examples.md"
+  }
+}

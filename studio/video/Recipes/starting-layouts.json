@@ -1,0 +1,358 @@
+{
+  "format": 1,
+  "about": "Where each placeable recipe starts when you hit Try on my shot. Coordinates are 1080x1920 pixels on the plain sketch scene, whose head sits at reference_head. Pieces that follow the head move with your measured head on your own scenes. Pieces are titles, captions or cards (kind: card, with h, radius, opacity). Fonts and colors are roles from Signature Style/profile.json: role display/caption/body/hand, color text/ink/accent/background. Every starting layout sits inside the Instagram Reels safe area (top 220, bottom 450, sides 35, and clear of the like/comment/share column: right 135 px from y 1160). Edit or add layouts freely; the recipe id must match Recipes/recipes.json.",
+  "reference_head": {
+    "x": 410,
+    "y": 630,
+    "w": 260,
+    "h": 300
+  },
+  "layouts": {
+    "title-tucked-behind-head": {
+      "zoom": 1.15,
+      "layers": [
+        {
+          "text": "START",
+          "role": "display",
+          "size": 220,
+          "color": "ink",
+          "align": "center",
+          "x": 0,
+          "y": 500,
+          "w": 1080,
+          "z": "behind",
+          "anchor": "head"
+        }
+      ]
+    },
+    "handwritten-lead": {
+      "zoom": 1,
+      "layers": [
+        {
+          "text": "the trick to",
+          "role": "hand",
+          "size": 76,
+          "color": "ink",
+          "align": "center",
+          "x": 60,
+          "y": 250,
+          "w": 960
+        },
+        {
+          "text": "my edit.",
+          "role": "display",
+          "size": 160,
+          "color": "ink",
+          "align": "center",
+          "x": 40,
+          "y": 340,
+          "w": 1000
+        }
+      ]
+    },
+    "serif-over-bold": {
+      "zoom": 1.1,
+      "layers": [
+        {
+          "text": "*the real reason*",
+          "role": "body",
+          "size": 64,
+          "color": "ink",
+          "align": "center",
+          "x": 60,
+          "y": 262,
+          "w": 960
+        },
+        {
+          "text": "time",
+          "role": "display",
+          "size": 220,
+          "color": "ink",
+          "align": "center",
+          "x": 40,
+          "y": 340,
+          "w": 1000
+        }
+      ]
+    },
+    "heavy-light-title": {
+      "zoom": 1,
+      "layers": [
+        {
+          "text": "Day 12",
+          "role": "display",
+          "size": 170,
+          "color": "ink",
+          "align": "center",
+          "x": 40,
+          "y": 246,
+          "w": 1000
+        },
+        {
+          "text": "my morning routine",
+          "role": "body",
+          "size": 60,
+          "color": "ink",
+          "align": "center",
+          "x": 40,
+          "y": 420,
+          "w": 1000
+        }
+      ]
+    },
+    "phrase-keyword-color": {
+      "zoom": 1,
+      "layers": [
+        {
+          "kind": "caption",
+          "text": "every word *shows up* here",
+          "role": "caption",
+          "size": 54,
+          "color": "text",
+          "accent": "accent",
+          "align": "center",
+          "x": 180,
+          "y": 1196,
+          "w": 720,
+          "shadow": true
+        }
+      ]
+    },
+    "setup-payoff-captions": {
+      "zoom": 1,
+      "layers": [
+        {
+          "kind": "caption",
+          "text": "the one thing that",
+          "role": "caption",
+          "size": 50,
+          "color": "text",
+          "align": "center",
+          "x": 90,
+          "y": 1150,
+          "w": 900,
+          "shadow": true
+        },
+        {
+          "kind": "caption",
+          "text": "changed everything",
+          "role": "caption",
+          "size": 72,
+          "color": "accent",
+          "align": "center",
+          "x": 180,
+          "y": 1210,
+          "w": 720,
+          "shadow": true
+        }
+      ]
+    },
+    "rising-italic-word": {
+      "zoom": 1,
+      "layers": [
+        {
+          "kind": "caption",
+          "text": "THE ONE THING",
+          "role": "body",
+          "size": 42,
+          "color": "text",
+          "align": "center",
+          "x": 90,
+          "y": 1140,
+          "w": 900,
+          "shadow": true
+        },
+        {
+          "kind": "caption",
+          "text": "*simple*",
+          "role": "display",
+          "size": 150,
+          "color": "text",
+          "align": "center",
+          "x": 90,
+          "y": 1190,
+          "w": 900,
+          "shadow": true
+        }
+      ]
+    },
+    "low-caption-line": {
+      "zoom": 1.15,
+      "layers": [
+        {
+          "kind": "caption",
+          "text": "every word still shows",
+          "role": "caption",
+          "size": 46,
+          "color": "text",
+          "align": "center",
+          "x": 240,
+          "y": 975,
+          "w": 600,
+          "shadow": true,
+          "anchor": "head"
+        }
+      ]
+    },
+    "diagonal-word-steps": {
+      "zoom": 1,
+      "layers": [
+        {
+          "kind": "caption",
+          "text": "every",
+          "role": "caption",
+          "size": 64,
+          "color": "ink",
+          "align": "left",
+          "x": 100,
+          "y": 560,
+          "w": 280,
+          "anchor": "head"
+        },
+        {
+          "kind": "caption",
+          "text": "word",
+          "role": "caption",
+          "size": 64,
+          "color": "ink",
+          "align": "left",
+          "x": 140,
+          "y": 650,
+          "w": 280,
+          "anchor": "head"
+        },
+        {
+          "kind": "caption",
+          "text": "*lands*",
+          "role": "caption",
+          "size": 64,
+          "color": "ink",
+          "accent": "accent",
+          "align": "left",
+          "x": 180,
+          "y": 740,
+          "w": 280,
+          "anchor": "head"
+        }
+      ]
+    },
+    "one-word-at-a-time": {
+      "zoom": 1,
+      "layers": [
+        {
+          "kind": "caption",
+          "text": "NOW",
+          "role": "display",
+          "size": 170,
+          "color": "text",
+          "align": "center",
+          "x": 90,
+          "y": 1150,
+          "w": 900,
+          "shadow": true
+        }
+      ]
+    },
+    "small-with-big-keyword": {
+      "zoom": 1,
+      "layers": [
+        {
+          "kind": "caption",
+          "text": "it all comes down to",
+          "role": "caption",
+          "size": 50,
+          "color": "text",
+          "align": "center",
+          "x": 90,
+          "y": 1140,
+          "w": 900,
+          "shadow": true
+        },
+        {
+          "kind": "caption",
+          "text": "TRUST",
+          "role": "display",
+          "size": 150,
+          "color": "accent",
+          "align": "center",
+          "x": 90,
+          "y": 1194,
+          "w": 900,
+          "shadow": true
+        }
+      ]
+    },
+    "card-behind-head": {
+      "zoom": 1,
+      "layers": [
+        {
+          "kind": "card",
+          "color": "background",
+          "x": 190,
+          "y": 300,
+          "w": 700,
+          "h": 560,
+          "radius": 36,
+          "opacity": 1,
+          "shadow": true,
+          "z": "behind",
+          "anchor": "head"
+        },
+        {
+          "text": "3 things I'd change",
+          "role": "display",
+          "size": 62,
+          "color": "ink",
+          "align": "left",
+          "x": 240,
+          "y": 344,
+          "w": 620,
+          "z": "behind",
+          "anchor": "head"
+        },
+        {
+          "text": "1. Film in one take\n2. Light from the side",
+          "role": "body",
+          "size": 46,
+          "color": "ink",
+          "align": "left",
+          "x": 240,
+          "y": 440,
+          "w": 600,
+          "z": "behind",
+          "anchor": "head"
+        }
+      ]
+    },
+    "short-title-card": {
+      "zoom": 1,
+      "layers": [
+        {
+          "kind": "card",
+          "color": "accent",
+          "x": 160,
+          "y": 270,
+          "w": 720,
+          "h": 300,
+          "radius": 28,
+          "opacity": 1,
+          "shadow": true,
+          "z": "front",
+          "anchor": "screen"
+        },
+        {
+          "text": "The one thing\nI'd change",
+          "role": "display",
+          "size": 88,
+          "color": "text",
+          "align": "center",
+          "x": 180,
+          "y": 316,
+          "w": 680,
+          "z": "front",
+          "anchor": "screen"
+        }
+      ]
+    }
+  }
+}

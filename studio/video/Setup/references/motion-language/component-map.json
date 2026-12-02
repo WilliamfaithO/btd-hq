@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "mechanics": [
+    {
+      "id": "weighted-contact",
+      "mechanic": "Approach, contact, directed reversal, settle",
+      "status": "implemented",
+      "implementation": "MotionParts.card / title / stamp",
+      "examples": "broll-teaching, screen-tutorial, story-opinion"
+    },
+    {
+      "id": "distinct-curves",
+      "mechanic": "Different title/icon/stamp catches and fitted models",
+      "status": "implemented",
+      "implementation": "components.js observed samples + spring / fall helpers",
+      "examples": "all selected motion treatments"
+    },
+    {
+      "id": "live-panel",
+      "mechanic": "Playing source, attached shell, delayed internal operation",
+      "status": "implemented",
+      "implementation": "template-player tutorial shell, live preview and tracks",
+      "examples": "screen-tutorial"
+    },
+    {
+      "id": "internal-focus",
+      "mechanic": "Magnify content inside a held shell",
+      "status": "implemented",
+      "implementation": "windowVideo zoom keeps the viewport bounds fixed",
+      "examples": "screen-tutorial"
+    },
+    {
+      "id": "preview-handoff",
+      "mechanic": "The held preview becomes full frame without changing source time",
+      "status": "implemented",
+      "implementation": "broll pose interpolation + outgoing base retirement",
+      "examples": "broll-teaching, product-reveal"
+    },
+    {
+      "id": "rear-type",
+      "mechanic": "Source-matched upper-field text occlusion",
+      "status": "implemented-with-matte",
+      "implementation": "source-hash-bound crown contour; no replacement foreground RGB",
+      "examples": "selected sample titles; recipient supplies matching matte"
+    },
+    {
+      "id": "staggered-group",
+      "mechanic": "Varied arrivals and a coordinated departure",
+      "status": "implemented",
+      "implementation": "live preview group, steps and folder sequence",
+      "examples": "broll-teaching, faceless-explainer, website-walkthrough"
+    },
+    {
+      "id": "causal-operation",
+      "mechanic": "Pointer contact changes the exact clip edge",
+      "status": "implemented",
+      "implementation": "shared drag displacement for pointer and timeline clip",
+      "examples": "screen-tutorial"
+    },
+    {
+      "id": "progressive-operation",
+      "mechanic": "An internal operation carries a useful hold",
+      "status": "implemented",
+      "implementation": "playhead, signal packet and progressive steps",
+      "examples": "screen-tutorial, faceless-explainer"
+    },
+    {
+      "id": "source-wipe",
+      "mechanic": "Compare corresponding current pixels with a moving divider",
+      "status": "implemented",
+      "implementation": "one source/time for monochrome and color halves",
+      "examples": "comparison-list"
+    },
+    {
+      "id": "quiet-payoff",
+      "mechanic": "Decisive emphasis followed by an intentional stable hold",
+      "status": "implemented",
+      "implementation": "calm path and stable text placement",
+      "examples": "story-opinion, clean-talking-head, motion-card"
+    },
+    {
+      "id": "independent-camera",
+      "mechanic": "Keep camera distinct from object and internal movement",
+      "status": "implemented",
+      "implementation": "Independent object/content paths; author a motivated camera path on the actual shot",
+      "examples": "all templates"
+    },
+    {
+      "id": "stack-and-flip",
+      "mechanic": "Identity-preserving collapse, stack and edge-on turn",
+      "status": "implemented",
+      "implementation": "effect-components.js stack with inputs.exit=flip; the same word nodes collapse, turn edge-on and release",
+      "examples": "Recipes/effects; adapt to actual source geometry and canonical timing."
+    },
+    {
+      "id": "room-wall",
+      "mechanic": "Measured wall-plane perspective and subject/furniture occlusion",
+      "status": "implemented-with-measured-inputs",
+      "implementation": "advanced-components.js wall-articles; perspective homography, source-bound held/per-frame wall quad and matched foreground",
+      "examples": "Recipes/effects; adapt to actual source geometry and canonical timing."
+    },
+    {
+      "id": "frame-break",
+      "mechanic": "Subject crosses a split seam with matching RGB/matte/camera",
+      "status": "implemented-with-matte",
+      "implementation": "effect-components.js frame-break; exact source/foreground geometry and cadence are checked",
+      "examples": "Recipes/effects; adapt to actual source geometry and canonical timing."
+    },
+    {
+      "id": "material-change",
+      "mechanic": "Coupled drag/growth, ignition/char, fragments and momentum",
+      "status": "implemented",
+      "implementation": "three-scenes.mjs interface-burn; live timeline, shared UV/char/burn treatment, fragment momentum and cooling embers",
+      "examples": "Recipes/effects; adapt to actual source geometry and canonical timing."
+    },
+    {
+      "id": "action-sound",
+      "mechanic": "Material-specific attacks, tails, silence and speech priority",
+      "status": "included-tooling",
+      "implementation": "audio.py + local SFX installation + motion standard",
+      "examples": "Production uses its declared word/contact cue map and actual exported audio checks"
+    }
+  ],
+  "identity": "User-owned. No source creator\u2019s typography, palette, media, pace quota or blanket camera behavior is imported.",
+  "coverage": "Portable full written construction, raw numeric tracking samples, fitted physics, device repertoire and motion standard are included. Original reference videos and hidden original project keyframes are not.",
+  "effects_catalog": "recipes/effects-catalog.json: adaptable mechanisms selected internally from the creator brief. No template picker, demo video dependency or generic device models."
+}

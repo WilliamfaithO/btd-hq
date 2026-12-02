@@ -1,0 +1,9 @@
+# Motion-engine review: what transfers
+
+The prior motion-engine showcase was described as “extremely close to the reference.” Its review found strong letter catches, icon pops, directed struck reactions and gravity piles. Several title/card/drop/zoom actions were close. Two important misses were a weak cut landing and a rubbery stamp where a short hang followed by a one-frame press was needed. The review was evidence about specific mechanics, not blanket acceptance of the whole engine or its final audio.
+
+Carry the good construction into the editor: word-anchored actions, mostly front-loaded travel, distinct catches, controlled contact/recoil, live content on useful holds, source-matched depth, finite exits and action-matched sound. Pure deterministic math and a single seekable timeline make the result inspectable at native cadence. The creator's typography, color, media and pacing remain their own.
+
+Carry the corrections too. Quantize the first visible frame so a partly sampled tween cannot create a ghost word. Tie two-shot transitions to the actual footage cut; an incoming world must not appear one frame early. Give a camera landing enough travel and a measured destination when it is selected, while keeping it independent of object contact. A stamp needs its own contact model, not an icon bounce with a new skin. Measure sound against the actual voice and verify the exported mix.
+
+Do not inherit experimental quotas for continuous movement, new graphics per second, cuts or sound density. More motion is not more craft. Slower direction changes spacing and useful holds while preserving decisive selected actions. The new kit defaults to quick speech-synced reveals and adapts density, intensity and holds to the creator and passage. It distributes this construction knowledge, editable mechanisms and tools without showcase videos or a template selection flow.

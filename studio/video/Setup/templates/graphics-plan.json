@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "style": "signature",
+  "visual_arc": "",
+  "opening_artifact": "outputs/accepted-opening.mp4",
+  "caption_system": "composition",
+  "music": {
+    "enabled": false,
+    "path": null,
+    "gain_db": -18
+  },
+  "sfx": {
+    "enabled": true,
+    "cues": [],
+    "no_action_reason": null
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 3,
+      "spoken_words": "Use the exact canonical words here",
+      "source": "face-only",
+      "visual": "Describe the frame and resting geometry",
+      "type_and_caption_ownership": "Canonical word indices / substitution spans",
+      "motion": {
+        "trigger": "canonical onset",
+        "approach": "",
+        "contact": "",
+        "recoil_settle": "",
+        "hold": "",
+        "exit_handoff": "",
+        "next_state": "Name the next scene or object state and the physical/semantic handoff; include a deliberate hold or cut when selected."
+      },
+      "camera": "",
+      "occlusion": "",
+      "grade": "",
+      "assets": [],
+      "sound": [],
+      "implementation_status": "to_build"
+    }
+  ],
+  "pacing": {
+    "basis": "creator direction, selected references and this script",
+    "contour": [],
+    "camera_density": "motivated independently",
+    "sound_density": "material- and attention-directed"
+  }
+}

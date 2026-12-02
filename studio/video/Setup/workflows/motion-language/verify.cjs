@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),loaded=require('./motion.js'),M=loaded.onsetFrame?loaded:globalThis.MotionLanguage;
+assert.equal(M.onsetFrame(2.923,60),176);assert.equal(M.onsetFrame(7.04,60),423);
+assert.equal(M.convertFrame(4,30,60),8);
+const p=M.track([{frame:0,values:{y:0}},{frame:8,values:{y:100}},{frame:12,values:{y:90}},{frame:20,values:{y:95}},{frame:30,values:{y:95}}]);
+assert.equal(p.atFrame(8).y,100);assert.equal(p.atFrame(12).y,90);
+for(let f=0;f<=8;f+=.05)assert(p.atFrame(f).y>=-1e-8&&p.atFrame(f).y<=100+1e-8);
+for(let f=8;f<=12;f+=.05)assert(p.atFrame(f).y>=90-1e-8&&p.atFrame(f).y<=100+1e-8);
+assert.equal(p.atFrame(-1).y,0);assert.equal(p.atFrame(99).y,95);
+for(const f of [15,0,29,8,11,15])assert.deepEqual(p.atSeconds(f/60),p.atFrame(f));
+assert.equal(M.impulse(1,{at:1}),0);assert.equal(M.impulse(2,{at:1}),0);
+assert.throws(()=>M.track([{frame:1,values:{x:0}},{frame:1,values:{x:1}}]));
+console.log('Motion Language motion PASS: native onset, time conversion, bounded travel/reversal, exact hold, deterministic random seeking and delayed reaction.');

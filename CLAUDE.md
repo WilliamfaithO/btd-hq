@@ -53,10 +53,17 @@ When you stop at a gate, do all the preparation first so his decision is one wor
 | `ops/` | Running the business: `events/` (one file per event), `sponsors/` (tracker), `weekly/` (reviews), `templates/` (reusable playbooks), `log.md` (append-only action log). |
 | `lab/` | R&D projects. `community-intelligence/` has the design and a draft database schema. |
 | `media/` | Editorial rules and the content calendar. |
+| `studio/` | The workforce: `video/`, `design/`, `words/`. Each is a department you open Claude Code in; it inherits this file. See `studio/README.md`. |
+| `growth/` | Department: marketing and sales (tickets, sponsors, members, social, numbers). |
+| `goods/` | Department: merch, membership, the printed publication, kits. |
 | `apps/` | Deployable code (empty until the first build; see `docs/architecture.md` for the build order). |
 | `data/` | Gitignored. Contact lists, exports, raw recordings. Local or cloud-session only. |
 | `docs/` | Architecture, deployment, setup. |
 | `.claude/` | Subagents, skills, slash commands, hooks, settings. |
+
+## Departments (Claude is the workforce)
+
+BTD's work is done by departments, each a folder with its own `CLAUDE.md`, settings, commands, briefs inbox, worklog and style memory: `studio/video`, `studio/design`, `studio/words`, `growth`, `goods`. Opening Claude Code in a department loads this file plus the department's. HQ (this root) plans and coordinates; departments make things. To hand work to a department from HQ, write a brief into its `briefs/` folder (or run the job with a subagent that reads that department's `CLAUDE.md` first). Humans outside Claude are recorded with `/track` (Airtable Tasks + `ops/people-at-work.md`). Edits to sensitive files ask the founder first from any department (`scripts/sensitive-paths.txt`). Strategy for how the parts feed each other: `context/flywheel.md` and `context/expressions.md`.
 
 ## How to work
 
