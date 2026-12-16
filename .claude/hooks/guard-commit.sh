@@ -10,7 +10,8 @@ case "$cmd" in
   *) exit 0 ;;
 esac
 
-cd "${CLAUDE_PROJECT_DIR:-.}" || exit 0
+root="$(git -C "${CLAUDE_PROJECT_DIR:-.}" rev-parse --show-toplevel 2>/dev/null)" || exit 0
+cd "$root" || exit 0
 [ -x scripts/pii-check.sh ] || exit 0
 
 if ! out="$(scripts/pii-check.sh --changed 2>&1)"; then

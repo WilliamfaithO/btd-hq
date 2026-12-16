@@ -1,0 +1,23 @@
+# Build craft: avoid silent failures
+
+- Give every host/card/media element a unique namespaced ID. Sub-compositions inline into one document with global CSS; host ID selectors can override a card unexpectedly. Scope styles and wrap each card script in an IIFE.
+- Timed elements carry `class="clip"`, `data-start`, `data-duration`, `data-track-index`. Media are direct children of the host root, never inside a timed wrapper or sub-composition template. Separate muted video and one audible voice/SFX track; do not duplicate source voice across layers.
+- A mounted video starts at its own media zero at its data-start. Cut a dedicated matching segment for a late mount; do not reuse source zero and expect a timeline offset to trim it automatically. Audio stays aligned to the locked cut.
+- Register one synchronously created paused timeline per composition ID. Sub-composition timelines use card-relative time. Convert absolute anchors at the boundary and use native integer-frame anchors for one-frame landings. Infinite repeat, live clocks and render-time fetches are forbidden.
+- Use comma-separated selector strings for GSAP, not arrays of strings. Avoid a snap overlapping an earlier active tween on the same property. Measure change around the event; a frozen still can pass lint.
+- Root geometry must match the selected native/preview contract and have actual CSS dimensions. A full-frame fill goes on a child, since some render paths drop a root background. A standalone root has no template wrapper; a sub-composition root does.
+- Matte parity is mandatory: use `scripts/remove-background-safe.py`, pad its coverage around the effect, preserve source-frame/camera/crop ownership and verify alpha with an explicit VP9 decoder when appropriate. Mounted is not the same as visible: assert both timing and activation. Never let the mask end before the action.
+- Generate dense captions and beat compositions from data. Declare every canonical word's owner and timing; do not silently skip or double it. Update transcript corrections centrally before rebuilding, never by transcribing the captioned render.
+- Assert plan promises in the builder: camera behavior, sound mounting, captions, assets, expected layer/cue counts. Source/config existence is not pixel/audio evidence. Run lint/validate/inspect, `check-gotchas.sh`, then inspect actual pixels at phone size and native-frame motion windows.
+- An accepted still fixes resting geometry; motion adds phases, not an unapproved redesign. If no visual storyboard was chosen, test runtime geometry against the text intent without inventing a static approval.
+- After integrated build, keep one editor owning captions, typography, timing, integration and feedback. Fix named passages and preserve all others. For timestamped feedback, render and inspect the changed section with transition/sound handles before another full render; follow revisions.md. Do not fork the job to reset an attempt or dispatch a chain of reviewers.
+- Serialize browser renders. Track long-process IDs, poll with the host's API, show useful progress and stop a stalled process before retrying. Preserve durable state before interruption; do not launch duplicate writers. Failed checks are failures, not implied acceptance.
+- Graphics edits invalidate their caption/composite; timing edits invalidate related audio. Lock/verify graphics before caption layers, then final voice/SFX and optional music. Reuse only content-verified cache hits.
+
+## Compositing checks from short-form builds
+
+- Preserve inherited alpha in nested drawing helpers: a child multiplies its opacity into the parent's current opacity, then restores the context. Resetting it to1 can make previews, echoes and captions ignore group fades. Check pixels before first visibility and after the planned exit.
+- Fit media with cover/contain or an explicit source crop. A changing panel aspect ratio must not stretch the person. Keep a full-resolution image for an expanding preview; use small textures only while the surface stays small.
+- Transfer continuing children exactly once. At a tile-to-timeline handoff, match bounds/crop/frame and retain landed children; draw the new container backing below them. Do not cover them and replay a fresh stagger.
+- Keep layer ownership explicit during a live-preview expansion. Retire the old subject as the preview takes over; match its final current frame/crop to the following shot. Inspect torso and hands as well as face for duplicate bands.
+- Route traveling panels behind the subject when their path crosses eyes/mouth. A safe resting position does not make the travel safe. Before/after source wipes should not repaint unrelated continuing graphics.

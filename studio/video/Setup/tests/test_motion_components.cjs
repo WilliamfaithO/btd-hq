@@ -1,0 +1,23 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const context=vm.createContext({});
+for(const name of ['motion.js','components.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,'../workflows/motion-language',name),'utf8'),context);
+const p=context.MotionParts;
+assert(Math.abs(p.value('title',4/30).scale-.9997)<1e-6);
+assert(Math.abs(p.path('title',60).atFrame(8).scale-p.path('title',30).atFrame(4).scale)<1e-10);
+assert(Math.abs(p.value('icon',0).scale-.4425)<1e-6);
+assert(p.value('card',.085).y>0);assert(p.value('card',.135).y<0);
+assert.equal(p.value('calm',.3).y,0);
+const before=p.value('title',.08);p.value('title',.2);p.value('title',0);const after=p.value('title',.08);
+assert.deepEqual(before,after);
+const hit=Math.sqrt(2*120/1800);assert(Math.abs(p.fall(hit))<1e-9);assert(p.fall(hit+.01)<0);assert.equal(p.fall(10),0);
+assert.equal(p.spring(0),0);assert.equal(p.spring(1),1);
+assert.notEqual(p.spring(.1,{damping:.9,frequency:32.6}),p.spring(.1,{damping:.27,frequency:49}));
+console.log('Motion Language paths: native-time conversion, independent catches, finite rebound and seek determinism PASS');
+
+const a=context.MotionLanguage.actions({fps:'60000/1001',events:[{id:'drop',contact_frame:60,approach_frames:6,settle_frames:3}]});
+const calls=[],tl={fromTo:(...v)=>calls.push(v),to:(...v)=>calls.push(v)};
+a.land(tl,'#folder','drop',{x:-100},{x:0});
+assert.equal(calls[0][3]+calls[0][2].duration,a.at('drop'));
+assert.equal(a.textAt('drop','Text',a.at('drop')),'T');
+assert.equal(a.textAt('drop','Text',a.at('drop')-.01),'');
+console.log('Shared visual contacts and rational-cadence typing PASS');

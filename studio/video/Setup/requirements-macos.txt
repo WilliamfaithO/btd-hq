@@ -1,0 +1,21 @@
+# The speech stack inspected in the source motion's working Python 3.11 environment.
+whisperx==3.8.6
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0
+torchcodec==0.7.0
+faster-whisper==1.2.1
+transformers==4.57.6
+pyannote.audio==4.0.7
+ctranslate2==4.8.1
+numpy==2.4.6
+Pillow==12.3.0
+
+# Face position for centered camera moves (OpenCV YuNet).
+opencv-python-headless==5.0.0.93
+
+# Link imports requested by the creator.
+yt-dlp==2026.10.26
+
+# faster-whisper 1.2.1 still uses the pre-19 PyAV audio API.
+av>=11,<19

@@ -1,0 +1,925 @@
+{
+  "version": 1,
+  "curves": [
+    {
+      "id": "title-catch",
+      "kind": "observed tracking samples; not recovered original keyframes",
+      "source_fps": "30/1",
+      "roi": [
+        254,
+        392,
+        846,
+        486
+      ],
+      "reference_frame": 70,
+      "rows": [
+        {
+          "f": 61,
+          "s": 1.0154,
+          "cx": 383.5,
+          "cy": 403.5,
+          "dx": -166.5,
+          "dy": -35.5,
+          "ncc": 0.266,
+          "alpha": 0.0
+        },
+        {
+          "f": 62,
+          "s": 1.5673,
+          "cx": 551.0,
+          "cy": 390.5,
+          "dx": 1.0,
+          "dy": -48.5,
+          "ncc": 0.662,
+          "alpha": 0.924
+        },
+        {
+          "f": 63,
+          "s": 1.2292,
+          "cx": 552.0,
+          "cy": 414.0,
+          "dx": 2.0,
+          "dy": -25.0,
+          "ncc": 0.974,
+          "alpha": 0.996
+        },
+        {
+          "f": 64,
+          "s": 1.075,
+          "cx": 551.0,
+          "cy": 430.5,
+          "dx": 1.0,
+          "dy": -8.5,
+          "ncc": 0.993,
+          "alpha": 1.002
+        },
+        {
+          "f": 65,
+          "s": 1.0154,
+          "cx": 550.5,
+          "cy": 436.5,
+          "dx": 0.5,
+          "dy": -2.5,
+          "ncc": 0.988,
+          "alpha": 1.001
+        },
+        {
+          "f": 66,
+          "s": 0.9997,
+          "cx": 550.0,
+          "cy": 439.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.992,
+          "alpha": 0.999
+        },
+        {
+          "f": 67,
+          "s": 0.9997,
+          "cx": 550.0,
+          "cy": 439.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 68,
+          "s": 0.9997,
+          "cx": 550.0,
+          "cy": 439.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 69,
+          "s": 0.9997,
+          "cx": 550.0,
+          "cy": 439.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 70,
+          "s": 0.9997,
+          "cx": 550.0,
+          "cy": 439.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 71,
+          "s": 0.9997,
+          "cx": 358.0,
+          "cy": 439.0,
+          "dx": -192.0,
+          "dy": 0.0,
+          "ncc": 0.998,
+          "alpha": 0.999
+        },
+        {
+          "f": 72,
+          "s": 0.9997,
+          "cx": 358.0,
+          "cy": 439.0,
+          "dx": -192.0,
+          "dy": 0.0,
+          "ncc": 0.998,
+          "alpha": 0.999
+        }
+      ],
+      "use": "Inspect confidence/visibility before selecting a path. Low-confidence/invisible estimates are not valid geometry. Convert time and travel units for the destination."
+    },
+    {
+      "id": "icon-pop-a",
+      "kind": "observed tracking samples; not recovered original keyframes",
+      "source_fps": "30/1",
+      "roi": [
+        286,
+        250,
+        526,
+        541
+      ],
+      "reference_frame": 99,
+      "rows": [
+        {
+          "f": 90,
+          "s": 0.1941,
+          "cx": 495.5,
+          "cy": 368.0,
+          "dx": 89.5,
+          "dy": -27.5,
+          "ncc": 0.501,
+          "alpha": 0.0
+        },
+        {
+          "f": 91,
+          "s": 0.2051,
+          "cx": 491.5,
+          "cy": 482.0,
+          "dx": 85.5,
+          "dy": 86.5,
+          "ncc": 0.501,
+          "alpha": -0.0
+        },
+        {
+          "f": 92,
+          "s": 0.4425,
+          "cx": 407.0,
+          "cy": 416.5,
+          "dx": 1.0,
+          "dy": 21.0,
+          "ncc": 0.692,
+          "alpha": 0.022
+        },
+        {
+          "f": 93,
+          "s": 0.6531,
+          "cx": 406.5,
+          "cy": 409.0,
+          "dx": 0.5,
+          "dy": 13.5,
+          "ncc": 0.825,
+          "alpha": 0.384
+        },
+        {
+          "f": 94,
+          "s": 0.8056,
+          "cx": 405.5,
+          "cy": 403.0,
+          "dx": -0.5,
+          "dy": 7.5,
+          "ncc": 0.898,
+          "alpha": 0.678
+        },
+        {
+          "f": 95,
+          "s": 0.9081,
+          "cx": 406.0,
+          "cy": 399.0,
+          "dx": 0.0,
+          "dy": 3.5,
+          "ncc": 0.952,
+          "alpha": 0.878
+        },
+        {
+          "f": 96,
+          "s": 0.9739,
+          "cx": 406.0,
+          "cy": 396.5,
+          "dx": 0.0,
+          "dy": 1.0,
+          "ncc": 0.976,
+          "alpha": 0.979
+        },
+        {
+          "f": 97,
+          "s": 0.9986,
+          "cx": 406.0,
+          "cy": 395.5,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.99,
+          "alpha": 0.993
+        },
+        {
+          "f": 98,
+          "s": 1.0085,
+          "cx": 406.0,
+          "cy": 395.5,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.993,
+          "alpha": 1.0
+        },
+        {
+          "f": 99,
+          "s": 0.9986,
+          "cx": 406.0,
+          "cy": 395.5,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 100,
+          "s": 0.9837,
+          "cx": 406.0,
+          "cy": 396.0,
+          "dx": 0.0,
+          "dy": 0.5,
+          "ncc": 0.994,
+          "alpha": 1.0
+        }
+      ],
+      "use": "Inspect confidence/visibility before selecting a path. Low-confidence/invisible estimates are not valid geometry. Convert time and travel units for the destination."
+    },
+    {
+      "id": "icon-pop-b",
+      "kind": "observed tracking samples; not recovered original keyframes",
+      "source_fps": "30/1",
+      "roi": [
+        555,
+        250,
+        791,
+        486
+      ],
+      "reference_frame": 127,
+      "rows": [
+        {
+          "f": 119,
+          "s": 0.2312,
+          "cx": 764.5,
+          "cy": 459.5,
+          "dx": 91.5,
+          "dy": 91.5,
+          "ncc": 0.432,
+          "alpha": 0.0
+        },
+        {
+          "f": 120,
+          "s": 0.2312,
+          "cx": 764.5,
+          "cy": 459.5,
+          "dx": 91.5,
+          "dy": 91.5,
+          "ncc": 0.432,
+          "alpha": 0.0
+        },
+        {
+          "f": 121,
+          "s": 0.6564,
+          "cx": 673.5,
+          "cy": 390.5,
+          "dx": 0.5,
+          "dy": 22.5,
+          "ncc": 0.772,
+          "alpha": 0.318
+        },
+        {
+          "f": 122,
+          "s": 0.8016,
+          "cx": 673.5,
+          "cy": 380.5,
+          "dx": 0.5,
+          "dy": 12.5,
+          "ncc": 0.879,
+          "alpha": 0.634
+        },
+        {
+          "f": 123,
+          "s": 0.9081,
+          "cx": 673.0,
+          "cy": 374.0,
+          "dx": 0.0,
+          "dy": 6.0,
+          "ncc": 0.957,
+          "alpha": 0.885
+        },
+        {
+          "f": 124,
+          "s": 0.9739,
+          "cx": 673.0,
+          "cy": 370.0,
+          "dx": 0.0,
+          "dy": 2.0,
+          "ncc": 0.988,
+          "alpha": 0.995
+        },
+        {
+          "f": 125,
+          "s": 0.9986,
+          "cx": 673.0,
+          "cy": 368.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.997,
+          "alpha": 1.0
+        },
+        {
+          "f": 126,
+          "s": 1.0086,
+          "cx": 673.0,
+          "cy": 367.0,
+          "dx": 0.0,
+          "dy": -1.0,
+          "ncc": 0.996,
+          "alpha": 1.004
+        },
+        {
+          "f": 127,
+          "s": 0.9986,
+          "cx": 673.0,
+          "cy": 368.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 128,
+          "s": 0.9837,
+          "cx": 673.0,
+          "cy": 369.0,
+          "dx": 0.0,
+          "dy": 1.0,
+          "ncc": 0.955,
+          "alpha": 0.999
+        }
+      ],
+      "use": "Inspect confidence/visibility before selecting a path. Low-confidence/invisible estimates are not valid geometry. Convert time and travel units for the destination."
+    },
+    {
+      "id": "panel-catch",
+      "kind": "observed tracking samples; not recovered original keyframes",
+      "source_fps": "30/1",
+      "roi": [
+        50,
+        244,
+        938,
+        486
+      ],
+      "reference_frame": 57,
+      "rows": [
+        {
+          "f": 50,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.783,
+          "alpha": 0.0
+        },
+        {
+          "f": 51,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.749,
+          "alpha": 0.281
+        },
+        {
+          "f": 52,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.731,
+          "alpha": 0.44
+        },
+        {
+          "f": 53,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.799,
+          "alpha": 0.528
+        },
+        {
+          "f": 54,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.846,
+          "alpha": 0.587
+        },
+        {
+          "f": 55,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.935,
+          "alpha": 0.818
+        },
+        {
+          "f": 56,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.987,
+          "alpha": 0.966
+        },
+        {
+          "f": 57,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 58,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.999,
+          "alpha": 1.003
+        },
+        {
+          "f": 59,
+          "s": 0.9997,
+          "cx": 494.0,
+          "cy": 365.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.998,
+          "alpha": 1.002
+        }
+      ],
+      "use": "Inspect confidence/visibility before selecting a path. Low-confidence/invisible estimates are not valid geometry. Convert time and travel units for the destination."
+    },
+    {
+      "id": "falling-tile-a",
+      "kind": "observed tracking samples; not recovered original keyframes",
+      "source_fps": "30/1",
+      "roi": [
+        334,
+        734,
+        486,
+        906
+      ],
+      "reference_frame": 522,
+      "rows": [
+        {
+          "f": 507,
+          "s": 0.8652,
+          "cx": 715.0,
+          "cy": 1794.5,
+          "dx": 305.0,
+          "dy": 974.5,
+          "ncc": 0.494,
+          "alpha": 0.0
+        },
+        {
+          "f": 508,
+          "s": 1.0037,
+          "cx": 411.5,
+          "cy": 149.5,
+          "dx": 1.5,
+          "dy": -670.5,
+          "ncc": 0.559,
+          "alpha": 0.648
+        },
+        {
+          "f": 509,
+          "s": 1.0663,
+          "cx": 411.0,
+          "cy": 295.5,
+          "dx": 1.0,
+          "dy": -524.5,
+          "ncc": 0.615,
+          "alpha": 0.716
+        },
+        {
+          "f": 510,
+          "s": 0.8783,
+          "cx": 729.0,
+          "cy": 1794.5,
+          "dx": 319.0,
+          "dy": 974.5,
+          "ncc": 0.482,
+          "alpha": 0.431
+        },
+        {
+          "f": 511,
+          "s": 0.8783,
+          "cx": 727.0,
+          "cy": 1788.5,
+          "dx": 317.0,
+          "dy": 968.5,
+          "ncc": 0.479,
+          "alpha": 0.504
+        },
+        {
+          "f": 512,
+          "s": 0.8005,
+          "cx": 1019.0,
+          "cy": 1689.0,
+          "dx": 609.0,
+          "dy": 869.0,
+          "ncc": 0.497,
+          "alpha": 0.164
+        },
+        {
+          "f": 513,
+          "s": 0.8005,
+          "cx": 1013.0,
+          "cy": 1683.0,
+          "dx": 603.0,
+          "dy": 863.0,
+          "ncc": 0.492,
+          "alpha": 0.234
+        },
+        {
+          "f": 514,
+          "s": 0.8005,
+          "cx": 1008.0,
+          "cy": 1678.0,
+          "dx": 598.0,
+          "dy": 858.0,
+          "ncc": 0.498,
+          "alpha": 0.298
+        },
+        {
+          "f": 515,
+          "s": 0.8005,
+          "cx": 1012.0,
+          "cy": 1674.0,
+          "dx": 602.0,
+          "dy": 854.0,
+          "ncc": 0.503,
+          "alpha": 0.274
+        },
+        {
+          "f": 516,
+          "s": 0.9838,
+          "cx": 410.0,
+          "cy": 820.5,
+          "dx": 0.0,
+          "dy": 0.5,
+          "ncc": 0.562,
+          "alpha": 0.874
+        },
+        {
+          "f": 517,
+          "s": 0.9986,
+          "cx": 410.0,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.548,
+          "alpha": 0.829
+        },
+        {
+          "f": 518,
+          "s": 0.9812,
+          "cx": 410.5,
+          "cy": 820.5,
+          "dx": 0.5,
+          "dy": 0.5,
+          "ncc": 0.546,
+          "alpha": 0.828
+        },
+        {
+          "f": 519,
+          "s": 0.9665,
+          "cx": 410.5,
+          "cy": 821.0,
+          "dx": 0.5,
+          "dy": 1.0,
+          "ncc": 0.603,
+          "alpha": 0.918
+        },
+        {
+          "f": 520,
+          "s": 0.9812,
+          "cx": 410.5,
+          "cy": 820.5,
+          "dx": 0.5,
+          "dy": 0.5,
+          "ncc": 0.697,
+          "alpha": 0.927
+        },
+        {
+          "f": 521,
+          "s": 0.9986,
+          "cx": 410.0,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.88,
+          "alpha": 0.977
+        },
+        {
+          "f": 522,
+          "s": 1.0013,
+          "cx": 410.0,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 523,
+          "s": 0.9986,
+          "cx": 410.0,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.956,
+          "alpha": 0.986
+        },
+        {
+          "f": 524,
+          "s": 0.9986,
+          "cx": 410.0,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.927,
+          "alpha": 0.969
+        },
+        {
+          "f": 525,
+          "s": 1.0013,
+          "cx": 410.0,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.844,
+          "alpha": 0.93
+        }
+      ],
+      "use": "Inspect confidence/visibility before selecting a path. Low-confidence/invisible estimates are not valid geometry. Convert time and travel units for the destination."
+    },
+    {
+      "id": "falling-tile-b",
+      "kind": "observed tracking samples; not recovered original keyframes",
+      "source_fps": "30/1",
+      "roi": [
+        614,
+        734,
+        737,
+        906
+      ],
+      "reference_frame": 522,
+      "rows": [
+        {
+          "f": 507,
+          "s": 0.8894,
+          "cx": 95.5,
+          "cy": 747.5,
+          "dx": -580.0,
+          "dy": -72.5,
+          "ncc": 0.622,
+          "alpha": 0.0
+        },
+        {
+          "f": 508,
+          "s": 0.9307,
+          "cx": 421.0,
+          "cy": 161.0,
+          "dx": -254.5,
+          "dy": -659.0,
+          "ncc": 0.64,
+          "alpha": 0.569
+        },
+        {
+          "f": 509,
+          "s": 1.0294,
+          "cx": 674.5,
+          "cy": 199.5,
+          "dx": -1.0,
+          "dy": -620.5,
+          "ncc": 0.793,
+          "alpha": 0.878
+        },
+        {
+          "f": 510,
+          "s": 1.0114,
+          "cx": 675.0,
+          "cy": 380.0,
+          "dx": -0.5,
+          "dy": -440.0,
+          "ncc": 0.702,
+          "alpha": 0.818
+        },
+        {
+          "f": 511,
+          "s": 1.0013,
+          "cx": 675.5,
+          "cy": 605.0,
+          "dx": 0.0,
+          "dy": -215.0,
+          "ncc": 0.726,
+          "alpha": 0.867
+        },
+        {
+          "f": 512,
+          "s": 0.9962,
+          "cx": 675.5,
+          "cy": 818.5,
+          "dx": 0.0,
+          "dy": -1.5,
+          "ncc": 0.729,
+          "alpha": 0.802
+        },
+        {
+          "f": 513,
+          "s": 0.9962,
+          "cx": 675.5,
+          "cy": 803.5,
+          "dx": 0.0,
+          "dy": -16.5,
+          "ncc": 0.75,
+          "alpha": 0.807
+        },
+        {
+          "f": 514,
+          "s": 1.0012,
+          "cx": 675.5,
+          "cy": 802.0,
+          "dx": 0.0,
+          "dy": -18.0,
+          "ncc": 0.745,
+          "alpha": 0.796
+        },
+        {
+          "f": 515,
+          "s": 1.0583,
+          "cx": 545.0,
+          "cy": 322.0,
+          "dx": -130.5,
+          "dy": -498.0,
+          "ncc": 0.75,
+          "alpha": 0.85
+        },
+        {
+          "f": 516,
+          "s": 1.0012,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.701,
+          "alpha": 0.783
+        },
+        {
+          "f": 517,
+          "s": 1.0012,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.695,
+          "alpha": 0.778
+        },
+        {
+          "f": 518,
+          "s": 0.9987,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.964,
+          "alpha": 0.976
+        },
+        {
+          "f": 519,
+          "s": 0.9987,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.895,
+          "alpha": 0.939
+        },
+        {
+          "f": 520,
+          "s": 0.9987,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.891,
+          "alpha": 0.934
+        },
+        {
+          "f": 521,
+          "s": 0.9987,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.943,
+          "alpha": 0.967
+        },
+        {
+          "f": 522,
+          "s": 1.0012,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 1.0,
+          "alpha": 1.0
+        },
+        {
+          "f": 523,
+          "s": 0.9987,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.989,
+          "alpha": 1.0
+        },
+        {
+          "f": 524,
+          "s": 0.9987,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.983,
+          "alpha": 1.001
+        },
+        {
+          "f": 525,
+          "s": 0.9987,
+          "cx": 675.5,
+          "cy": 820.0,
+          "dx": 0.0,
+          "dy": 0.0,
+          "ncc": 0.972,
+          "alpha": 1.002
+        }
+      ],
+      "use": "Inspect confidence/visibility before selecting a path. Low-confidence/invisible estimates are not valid geometry. Convert time and travel units for the destination."
+    }
+  ],
+  "fitted_models": {
+    "soft_pop": {
+      "damping_ratio": 0.82,
+      "angular_frequency_rad_s": 19.3
+    },
+    "title": {
+      "damping_ratio": 0.9,
+      "angular_frequency_rad_s": 32.6
+    },
+    "numeral": {
+      "damping_ratio": 0.27,
+      "angular_frequency_rad_s": 49
+    },
+    "gravity_fit": {
+      "pixels_per_source_frame_squared": 40,
+      "source_fps": 30,
+      "restitution": 0.18,
+      "note": "Measured-space fit. Normalize travel and convert units; never use 40px/frame2 as a universal production constant."
+    }
+  }
+}

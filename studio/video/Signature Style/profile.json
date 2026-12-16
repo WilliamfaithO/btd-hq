@@ -1,0 +1,57 @@
+{
+  "status": "provisional",
+  "name": "",
+  "instagram_handle": "",
+  "language": "en",
+  "default_style": "signature",
+  "colors": {
+    "background": "#F4F4F2",
+    "ink": "#202124",
+    "text_on_footage": "#FFFFFF",
+    "accent": "#59636E"
+  },
+  "fonts": {
+    "display": {
+      "family": "Inter",
+      "weight": 700,
+      "source": "bundled SIL OFL 1.1",
+      "path": "Setup/assets/fonts/Inter-Bold.otf"
+    },
+    "captions": {
+      "family": "Inter",
+      "weight": 700,
+      "source": "bundled SIL OFL 1.1",
+      "path": "Setup/assets/fonts/Inter-Bold.otf"
+    },
+    "body": {
+      "family": "Inter",
+      "weight": 400,
+      "source": "bundled SIL OFL 1.1",
+      "path": "Setup/assets/fonts/Inter-Regular.otf"
+    }
+  },
+  "voice_and_tone": "",
+  "references": [],
+  "approval_evidence": "",
+  "caption_preferences": {
+    "enabled": true,
+    "words_per_group": 4,
+    "position": "chest",
+    "motion": "phrase-at-once",
+    "anchor_y": 0.64,
+    "reveal": "phrase",
+    "single_line": true
+  },
+  "motion_intensity": "speech-led; decisive catches, useful holds, adapt to creator pace",
+  "library_preferences": {
+    "broll": {
+      "reuse": "provided-or-requested",
+      "instruction": ""
+    }
+  },
+  "visual_direction": {
+    "mode": "adaptive",
+    "instruction": "No fixed house aesthetic. Infer a coherent palette, material, typography, image treatment and camera language from this job and current creator direction.",
+    "profile_colors": "Compatibility fallback for an unstyled scaffold while this profile is provisional; author job colors with design.palette."
+  }
+}

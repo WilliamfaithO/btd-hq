@@ -1,0 +1,1524 @@
+{
+ "about": "The recipe menu. Each recipe is a starting point with a sayable name: the editor looks it up by name, starts from builds_with and adapts it to the creator's footage, words and style. 'custom' means no close kit build exists; author a new construction in the same engine. Recipes/index.html is generated from this file by Setup/scripts/recipe-menu.py build.",
+ "groups": [
+  {
+   "id": "openings",
+   "name": "Openings",
+   "blurb": "How the first few seconds land."
+  },
+  {
+   "id": "captions",
+   "name": "Captions",
+   "blurb": "How your words show up on screen."
+  },
+  {
+   "id": "layouts",
+   "name": "Layouts",
+   "blurb": "How you and the graphics share the screen."
+  },
+  {
+   "id": "camera",
+   "name": "Camera and pace",
+   "blurb": "How the shot moves and how fast the edit feels."
+  },
+  {
+   "id": "proof",
+   "name": "Proof",
+   "blurb": "Real evidence that what you're saying is true."
+  },
+  {
+   "id": "beats",
+   "name": "Quick graphics",
+   "blurb": "Short moments that explain or land one line."
+  },
+  {
+   "id": "screens",
+   "name": "Recreated app screens",
+   "blurb": "Made-up app moments. Keep them generic and say they're illustrations."
+  },
+  {
+   "id": "showpieces",
+   "name": "Big moments",
+   "blurb": "Bigger one-off moments. Use one per video, not several in a row."
+  },
+  {
+   "id": "color",
+   "name": "Color and look",
+   "blurb": "The overall look of the picture."
+  },
+  {
+   "id": "sound",
+   "name": "Sound",
+   "blurb": "Effects and music under your voice."
+  }
+ ],
+ "core": {
+  "captions": "The caption system: phrase captions by default, progressive or single-word modes and design.caption_layout (Setup/references/craft.md, construction.md).",
+  "look": "Per-video look data: design.look (surface, tilt, stroke, grade, vignette, letterbox) and Setup/references/grading.md.",
+  "sound": "Action sound cues: effects.py --sound and design.sounds (Setup/references/action-sound.md).",
+  "music": "A separate music bed under the voice; the creator supplies or chooses licensed music.",
+  "b-roll": "Supplied clips and photos through media-library.py, placed full screen or as a picture-scene card.",
+  "pace": "Beat density in the plan (recipes.py plan): how often something new lands, and how long holds last.",
+  "filming": "Nothing to build: a filming direction the creator records."
+ },
+ "recipes": [
+  {
+   "name": "Logo name tags",
+   "id": "logo-name-labels",
+   "group": "openings",
+   "see": "Two or three white name tags stack near the top, each with a tool's logo.",
+   "use_when": "Your video compares or combines tools by name.",
+   "you_need": "Each tool's official logo, and a first line that names them.",
+   "how": "Each tag pops in when you say that tool's name and stays up until the first cut.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene",
+    "label-chip-deal"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Open on the result",
+   "id": "open-at-the-result",
+   "group": "openings",
+   "see": "You film your first line at the place, or with the thing, you're promising, so people see the result first.",
+   "use_when": "The result is a place you can stand or something you can hold up.",
+   "you_need": "One take filmed at the result.",
+   "how": "Nothing to build. The video just starts on that take.",
+   "tags": [
+    "film it"
+   ],
+   "builds_with": [
+    "filming"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Question with logos",
+   "id": "question-with-logos",
+   "group": "openings",
+   "see": "Your opening question shows up near the top as you ask it, and the tools' logos appear when you name the first one.",
+   "use_when": "You open by asking about specific tools.",
+   "you_need": "Logos, and a first sentence that's a question.",
+   "how": "The question text takes the place of captions while it's on screen. The logos appear on the first tool name.",
+   "tags": [],
+   "builds_with": [
+    "phrase-catch",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Handwritten lead-in",
+   "id": "handwritten-lead",
+   "group": "openings",
+   "see": "A short handwritten phrase sits on top, and the main title lands under it in big bold letters.",
+   "use_when": "You want a calm, personal opening.",
+   "you_need": "An opening line you can split into a short intro and a title.",
+   "how": "The handwriting writes itself on, then the title lands on the word you say.",
+   "tags": [],
+   "builds_with": [
+    "editorial-type",
+    "phrase-catch",
+    "look"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Title behind head",
+   "id": "title-tucked-behind-head",
+   "group": "openings",
+   "see": "A large title sits on the wall behind you, and your head covers part of it, so it looks like it's in the room.",
+   "use_when": "A bold opening with space above your head.",
+   "you_need": "A cut-out of you (your background removed) and some empty wall.",
+   "how": "The title goes between the wall and you. Your head overlapping it does the work.",
+   "tags": [],
+   "builds_with": [
+    "depth-moment",
+    "background-word-sequence"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Italic lead-in",
+   "id": "serif-over-bold",
+   "group": "openings",
+   "see": "A thin slanted line introduces the thought, then one heavy word lands under it.",
+   "use_when": "A soft, magazine-style opening.",
+   "you_need": "An opening line in two parts.",
+   "how": "The italic line writes on first. The heavy word lands when you say it.",
+   "tags": [],
+   "builds_with": [
+    "editorial-type"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Quick title card",
+   "id": "short-title-card",
+   "group": "openings",
+   "see": "Your opening line sits in a solid color block for the first few seconds, then it's just you.",
+   "use_when": "People need to read the hook, but you want the rest of the video clean.",
+   "you_need": "A short opening line.",
+   "how": "A color block with the hook, gone by about three seconds.",
+   "tags": [],
+   "builds_with": [
+    "phrase-catch"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Stacked title",
+   "id": "heavy-light-title",
+   "group": "openings",
+   "see": "Two stacked lines open the video: bold on top, thin underneath. Both float away once the hook is done.",
+   "use_when": "A title-style opening for a series or a day in your life.",
+   "you_need": "Two short lines.",
+   "how": "Bold over thin, centered, floating away after the hook.",
+   "tags": [],
+   "builds_with": [
+    "editorial-type"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Crossed-out tool",
+   "id": "struck-old-tool",
+   "group": "openings",
+   "see": "Two app icons sit side by side. A line crosses out the old one, and the new one stays.",
+   "use_when": "Showing one tool replaces another without saying it.",
+   "you_need": "Both apps' official icons.",
+   "how": "The icons pop in, then the line draws across the old one.",
+   "tags": [],
+   "builds_with": [
+    "icon-catch-strike"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Sticker title",
+   "id": "outlined-caps-stickers",
+   "group": "openings",
+   "see": "Big outlined capital letters with a small subtitle and a few sticker emoji.",
+   "use_when": "A warm, playful opening.",
+   "you_need": "A short opening line.",
+   "how": "Outlined letters with a few stickers around them.",
+   "tags": [],
+   "builds_with": [
+    "phrase-catch",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Boxed word captions",
+   "id": "boxed-keyword-captions",
+   "group": "captions",
+   "see": "Captions show a few words at a time, and one important word sits in a white rounded box.",
+   "use_when": "Teaching lines where each phrase has one word that matters.",
+   "you_need": "One chosen word per phrase.",
+   "how": "Mark one word per phrase to box. Move the box if it would cover a screen or product.",
+   "tags": [],
+   "builds_with": [
+    "captions"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Setup and payoff captions",
+   "id": "setup-payoff-captions",
+   "group": "captions",
+   "see": "A small first line sets up the thought, and the payoff words land underneath, bigger and in your accent color.",
+   "use_when": "Sentences that build to a point.",
+   "you_need": "Each phrase split into a setup and a payoff.",
+   "how": "Two lines per caption. The payoff line fades in on its first word.",
+   "tags": [],
+   "builds_with": [
+    "captions"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Rising word captions",
+   "id": "rising-italic-word",
+   "group": "captions",
+   "see": "A thin line of widely spaced capitals sets up the thought, then one key word rises into place in big italics.",
+   "use_when": "Slower, thoughtful moments.",
+   "you_need": "Phrases with one clear key word.",
+   "how": "The key word slides up into place. Every spoken word still shows.",
+   "tags": [],
+   "builds_with": [
+    "captions",
+    "editorial-type"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Chin-line captions",
+   "id": "low-caption-line",
+   "group": "captions",
+   "see": "Captions shrink to one short line just under your chin, leaving the rest of the screen clear.",
+   "use_when": "There's a screen or app above you, or you want quiet captions.",
+   "you_need": "Where your chin sits in the shot.",
+   "how": "The caption line follows your face. Every word still shows.",
+   "tags": [],
+   "builds_with": [
+    "captions"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Staircase captions",
+   "id": "diagonal-word-steps",
+   "group": "captions",
+   "see": "Each word appears as you say it. Each new line sits a bit lower and further across, like stairs, then the block clears.",
+   "use_when": "Thoughtful lines with empty wall on one side of you.",
+   "you_need": "Clear space beside you.",
+   "how": "Word timing comes from the transcript. Words only go in empty space, never on your face.",
+   "tags": [],
+   "builds_with": [
+    "captions"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Accent color captions",
+   "id": "phrase-keyword-color",
+   "group": "captions",
+   "see": "Words appear a few at a time as you speak, with one word in each phrase in your accent color.",
+   "use_when": "Everyday captions.",
+   "you_need": "One key word per phrase.",
+   "how": "Mark one word per phrase to color.",
+   "tags": [],
+   "builds_with": [
+    "captions"
+   ],
+   "custom": false
+  },
+  {
+   "name": "One-word captions",
+   "id": "one-word-at-a-time",
+   "group": "captions",
+   "see": "Each word flashes up on its own, big and in capitals.",
+   "use_when": "Fast, punchy delivery.",
+   "you_need": "Word timing from the transcript.",
+   "how": "One word on screen for each spoken word.",
+   "tags": [],
+   "builds_with": [
+    "captions"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Big word captions",
+   "id": "small-with-big-keyword",
+   "group": "captions",
+   "see": "Most of the caption stays small. The one word that matters is much bigger and in your accent color.",
+   "use_when": "Calm captions that still land the point.",
+   "you_need": "One key word per line.",
+   "how": "Two sizes in one caption.",
+   "tags": [],
+   "builds_with": [
+    "captions"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Captions off",
+   "id": "no-captions",
+   "group": "captions",
+   "see": "No captions. Any words on screen come from titles or graphics.",
+   "use_when": "Quiet, polished videos, if you choose to skip captions.",
+   "you_need": "Nothing extra.",
+   "how": "Turn captions off and let titles and graphics carry the text.",
+   "tags": [],
+   "builds_with": [
+    "captions"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Overhead text",
+   "id": "wall-above-head",
+   "group": "layouts",
+   "see": "The camera sits lower than usual, so the empty wall above your head becomes the spot for every word.",
+   "use_when": "A calm talk in front of a plain wall.",
+   "you_need": "A wider shot with lots of space above your head.",
+   "how": "Text sits above your head and below the top edge of the screen.",
+   "tags": [],
+   "builds_with": [
+    "phrase-catch",
+    "depth-moment"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Corner box",
+   "id": "speaker-in-corner-frame",
+   "group": "layouts",
+   "see": "The screen recording fills the screen, and you keep talking from a small tilted box in one corner.",
+   "use_when": "Walking through a process where the screen matters more than your face.",
+   "you_need": "A real screen recording.",
+   "how": "You go in a small box with a white border and a slight tilt. The screen recording stays sharp.",
+   "tags": [],
+   "builds_with": [
+    "footage-screen-transition",
+    "screen-zoom"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Floating cards",
+   "id": "cards-behind-and-in-front",
+   "group": "layouts",
+   "see": "You're cut out from the room, with cards floating behind your shoulders and others passing in front. The room goes soft.",
+   "use_when": "Showing several related things at once.",
+   "you_need": "A cut-out of you.",
+   "how": "Stack it in layers: back cards, then you, then front cards. Blur the room.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene",
+    "depth-moment"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Proof on top",
+   "id": "proof-top-speaker-bottom",
+   "group": "layouts",
+   "see": "The screen splits. Proof or clips fill the top half while you keep talking in the bottom half.",
+   "use_when": "Teaching with lots of proof.",
+   "you_need": "The proof: screenshots, clips, results.",
+   "how": "Cut straight from one proof item to the next. Your face stays in the bottom half.",
+   "tags": [],
+   "builds_with": [
+    "subject-over-supporting-media"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Empty-space graphics",
+   "id": "graphics-in-open-space",
+   "group": "layouts",
+   "see": "Your normal shot stays. Graphics only appear in the empty space around you.",
+   "use_when": "Most talking videos.",
+   "you_need": "Some empty space in your shot.",
+   "how": "Find the empty space and put graphics there, never on your face.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Layout per idea",
+   "id": "rotating-frame-layouts",
+   "group": "layouts",
+   "see": "Each new idea gets a new arrangement: proof above you, then you beside one big word, then proof filling the screen.",
+   "use_when": "Longer explainers that need variety.",
+   "you_need": "Proof for each idea.",
+   "how": "Change the layout when a new idea starts, not in the middle of one.",
+   "tags": [],
+   "builds_with": [
+    "subject-over-supporting-media",
+    "picture-scene",
+    "footage-screen-transition"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Before and after",
+   "id": "before-after-side-by-side",
+   "group": "layouts",
+   "see": "A small labeled before clip and a bigger after clip play next to each other.",
+   "use_when": "Showing an edit or a change.",
+   "you_need": "Matching before and after clips.",
+   "how": "Two clips playing in sync on a soft background, both labeled.",
+   "tags": [],
+   "builds_with": [
+    "versus",
+    "before-after-slider"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Pastel cut-out",
+   "id": "pastel-cutout-canvas",
+   "group": "layouts",
+   "see": "You're cut out onto a soft one-color background, with tilted clips and stickers around you.",
+   "use_when": "A playful, scrapbook-style series.",
+   "you_need": "A cut-out of you.",
+   "how": "Flat background, then you, then a few tilted clips.",
+   "tags": [],
+   "builds_with": [
+    "subject-color-background",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Subtle reframe",
+   "id": "subtle-reframe",
+   "group": "camera",
+   "see": "At a new thought, the shot cuts to a slightly different framing: a little closer, or shifted a little to one side. Nothing zooms or slides. The new framing is just there. It also hides the cuts where a pause or a retake was removed.",
+   "use_when": "Any talking video filmed on a tripod.",
+   "you_need": "A sharp take with a little room around you.",
+   "how": "An instant change of about 5 to 10 percent at a new thought or a cut. Keep it small so it feels natural, and switch back to the normal framing at the next one.",
+   "tags": [],
+   "builds_with": [
+    "camera:reframe"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Snap zoom",
+   "id": "snap-zoom",
+   "group": "camera",
+   "see": "On a key word, the shot jumps closer in an instant, from a waist-up shot to your chest and shoulders. Closer, but not right in your face.",
+   "use_when": "Landing one important word or line.",
+   "you_need": "A sharp take, so the closer shot still looks clean.",
+   "how": "An instant zoom of about 20 to 30 percent on the word, then cut back to the normal framing at the next sentence. A few per video, not every line.",
+   "tags": [],
+   "builds_with": [
+    "camera:snap"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Slow creep",
+   "id": "slow-creep",
+   "group": "camera",
+   "see": "Through a story or a tense stretch, the shot creeps in so slowly that most people won't notice. When that part ends, it cuts straight back to your normal framing. It never zooms back out.",
+   "use_when": "Stories, tense moments, or building up to a point.",
+   "you_need": "A sharp take, so the closer framing still looks clean.",
+   "how": "A slow, steady zoom in of about 10 to 15 percent across the whole stretch. At the next thought, cut back to the normal framing.",
+   "tags": [],
+   "builds_with": [
+    "camera:creep"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Slide over",
+   "id": "slide-over-for-graphic",
+   "group": "camera",
+   "see": "When a graphic comes in, the shot slides smoothly so you move to one side and the graphic gets the open half. When the graphic leaves, the shot cuts back to your normal framing.",
+   "use_when": "A graphic needs more room than your shot has.",
+   "you_need": "A sharp take, since the shot is zoomed in a little so it has room to slide.",
+   "how": "A smooth sideways move with a slight zoom, timed with the graphic coming in, so you sit to one side and the graphic gets the open side. Cut back to the normal framing when it leaves.",
+   "tags": [],
+   "builds_with": [
+    "camera:slide",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Pull-back reveal",
+   "id": "pull-back-reveal",
+   "group": "camera",
+   "see": "The video starts close on your face or on one thing, then zooms out smoothly to show the whole picture: the room, the setup or the result.",
+   "use_when": "Openings, or the moment you show what something was part of.",
+   "you_need": "A sharp take, since it starts zoomed in.",
+   "how": "Start about 30 percent closer, hold for a beat, then zoom out smoothly over a second or two to your normal framing.",
+   "tags": [],
+   "builds_with": [
+    "camera:pullback"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Dopamine junkie",
+   "id": "quick-visual-rhythm",
+   "group": "camera",
+   "see": "Something new shows up every two or three seconds, and the same kind of graphic never shows twice in a row.",
+   "use_when": "Fast teaching videos.",
+   "you_need": "Enough visuals planned for each part.",
+   "how": "Plan the parts first, then mix up what shows each time.",
+   "tags": [],
+   "builds_with": [
+    "pace",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Slower pace",
+   "id": "calm-slow-edit",
+   "group": "camera",
+   "see": "Long stretches on one shot, gentle zooms and lots of space. Graphics are rare, so they count when they show up.",
+   "use_when": "Thoughtful or polished videos.",
+   "you_need": "A strong take.",
+   "how": "Long holds, slow smooth zooms, few graphics.",
+   "tags": [],
+   "builds_with": [
+    "pace",
+    "camera:push"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Wide-close switch",
+   "id": "wide-tight-alternation",
+   "group": "camera",
+   "see": "One take switches between a wide shot and a close shot every sentence, with the pauses cut out.",
+   "use_when": "Rants and longer talks.",
+   "you_need": "A take with room to zoom in.",
+   "how": "Switch the framing at each new sentence. A straight cut, no smooth move.",
+   "tags": [],
+   "builds_with": [
+    "camera:cut"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Push in",
+   "id": "push-toward-face",
+   "group": "camera",
+   "see": "On lines you want to stress, the shot glides in toward your face, then eases back out.",
+   "use_when": "Adding emphasis without graphics.",
+   "you_need": "Face tracking, so the zoom stays on you.",
+   "how": "A slow zoom centered on your face, easing in and out.",
+   "tags": [],
+   "builds_with": [
+    "camera:push"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Blur zoom",
+   "id": "blur-zoom-cutaway",
+   "group": "camera",
+   "see": "Fast, blurry zooms carry you into each clip and back out, with a warm flash of light.",
+   "use_when": "High-energy edits.",
+   "you_need": "The clips you'll cut to.",
+   "how": "A zoom blur and a light flash each time you cut to a clip.",
+   "tags": [],
+   "builds_with": [
+    "forward-zoom-transition",
+    "single-frame-accent"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Throwback clips",
+   "id": "personal-archive-receipts",
+   "group": "proof",
+   "see": "When the story goes back in time, your real old clips and photos show up right then.",
+   "use_when": "Talking about where you started or what changed.",
+   "you_need": "Your own old photos and clips.",
+   "how": "Each photo or clip lands on the line, with the year handwritten beside it.",
+   "tags": [],
+   "builds_with": [
+    "b-roll",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Finger on the number",
+   "id": "pointed-result-insert",
+   "group": "proof",
+   "see": "A quick clip, filmed on your phone, of your own screen with your finger on the real number.",
+   "use_when": "A result people need to believe.",
+   "you_need": "That short clip, filmed by you.",
+   "how": "Nothing to build. Cut the clip in on the line.",
+   "tags": [
+    "film it"
+   ],
+   "builds_with": [
+    "filming"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Company demo clip",
+   "id": "maker-demo-clips",
+   "group": "proof",
+   "see": "Two to five seconds of the company's own demo video, with a small label saying where it's from.",
+   "use_when": "Showing what a product does.",
+   "you_need": "Demo footage you're allowed to use.",
+   "how": "Short trimmed clips with a source label.",
+   "tags": [],
+   "builds_with": [
+    "b-roll"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Screen zoom to number",
+   "id": "pointer-on-screen-recording",
+   "group": "proof",
+   "see": "A real screen recording zooms in on the result while the mouse pointer rests on it, with a small source label.",
+   "use_when": "Proving a number from a real tool.",
+   "you_need": "Your screen recording.",
+   "how": "Show the pointer first, then zoom in on the number.",
+   "tags": [],
+   "builds_with": [
+    "screen-zoom",
+    "evidence-capture"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Number behind head",
+   "id": "number-climbs-behind-head",
+   "group": "proof",
+   "see": "A big number counts up on the wall behind you as you say it.",
+   "use_when": "One headline number.",
+   "you_need": "The real number.",
+   "how": "Counting digits placed behind you, with your head overlapping them.",
+   "tags": [],
+   "builds_with": [
+    "rolling-number-display",
+    "depth-moment"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Logo shuffle",
+   "id": "rapid-logo-swap",
+   "group": "beats",
+   "see": "Logos swap quickly in one spot, then stop when your line lands.",
+   "use_when": "Showing nonstop change or too many choices.",
+   "you_need": "Four or more logos.",
+   "how": "Fast swaps at a steady beat, then a stop on the line.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Typed quote",
+   "id": "typed-quote",
+   "group": "beats",
+   "see": "When you repeat something people tell you, the sentence types out letter by letter inside quotation marks.",
+   "use_when": "Objections, or things people say to you.",
+   "you_need": "You saying the quote out loud.",
+   "how": "The typing keeps pace with your voice and takes the place of captions while it's up.",
+   "tags": [],
+   "builds_with": [
+    "phrase-catch"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Step cards",
+   "id": "flow-step-cards",
+   "group": "beats",
+   "see": "Each step of a process, like a comment, then a message, then an email, shows up as a plain card.",
+   "use_when": "Explaining how one step leads to the next.",
+   "you_need": "The steps.",
+   "how": "Plain flat cards, no glow or 3D. They show the idea, not real messages.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "picture-scene",
+    "notification-stack"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Logo glow",
+   "id": "single-logo-glow",
+   "group": "beats",
+   "see": "One official logo and its name appear alone, with a soft glow and a quick shine across it.",
+   "use_when": "Introducing a tool for the first time.",
+   "you_need": "The official logo.",
+   "how": "The logo pops in, glows, gets one shine and a small sound.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene",
+    "single-frame-accent"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Calendar flip",
+   "id": "calendar-years-back",
+   "group": "beats",
+   "see": "A plain white calendar flips back through the years until it hits the one you mention.",
+   "use_when": "Jumping back in time.",
+   "you_need": "The real year.",
+   "how": "The calendar flips, then cut cleanly back to you.",
+   "tags": [],
+   "builds_with": [
+    "rolling-digits",
+    "day-counter"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Switches off",
+   "id": "switches-turning-off",
+   "group": "beats",
+   "see": "Phone-style switches, like Wi-Fi and calls, flip off one at a time with your words.",
+   "use_when": "Talking about unplugging or turning something off.",
+   "you_need": "What you're turning off, said out loud.",
+   "how": "Each switch flips on its word.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "picture-scene"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Photo prints",
+   "id": "flash-printed-photos",
+   "group": "beats",
+   "see": "Real photos land on screen as white-bordered prints, each with a quick flash and a camera click.",
+   "use_when": "Trips, events, life moments.",
+   "you_need": "Your own photos.",
+   "how": "Tilted prints with white borders, one flash and a click sound each.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene",
+    "single-frame-accent",
+    "b-roll"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Card behind head",
+   "id": "card-behind-head",
+   "group": "beats",
+   "see": "A card sits on the wall just behind your head, and your head overlaps its bottom edge, so it looks like part of the room. It can look like a phone notes app with a short list typing in, or it can hold an image or a GIF.",
+   "use_when": "You want to show a list, a quote, a picture or a reaction GIF without covering you.",
+   "you_need": "A cut-out of you (your background removed), some wall around your head, and what goes on the card.",
+   "how": "The card goes between the wall and you, so your head stays in front of it. It slides up gently and settles, and notes type in line by line. Keep it off your face.",
+   "tags": [],
+   "builds_with": [
+    "depth-moment",
+    "picture-scene",
+    "background-article-cards"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Pinned line",
+   "id": "held-handwritten-line",
+   "group": "beats",
+   "see": "One short handwritten line stays near the top from start to finish, usually what you want people to do.",
+   "use_when": "You want your ask on screen from the first second.",
+   "you_need": "One short line.",
+   "how": "It stays on screen the whole time, a little below the very top. Captions still run.",
+   "tags": [],
+   "builds_with": [
+    "phrase-catch"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Logo roles",
+   "id": "logo-tiles-with-roles",
+   "group": "beats",
+   "see": "Official logos appear as you name them, each with one word for what it does.",
+   "use_when": "Introducing a set of tools.",
+   "you_need": "Official logos.",
+   "how": "Each logo pops in on its name.",
+   "tags": [],
+   "builds_with": [
+    "label-chip-deal",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Logo arrows",
+   "id": "logos-joined-by-arrows",
+   "group": "beats",
+   "see": "Tool logos sit apart and a hand-drawn arrow links them, so you can see what passes to what.",
+   "use_when": "Explaining how tools work together.",
+   "you_need": "The logos and how they connect.",
+   "how": "Arrows draw themselves between the logos.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene",
+    "drawn-annotation"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Question word",
+   "id": "question-word",
+   "group": "beats",
+   "see": "One big word, like why, lands when you ask a question or the story turns.",
+   "use_when": "A question or a turn in the story.",
+   "you_need": "The word you say.",
+   "how": "The word pops in, holds for a moment, then clears.",
+   "tags": [],
+   "builds_with": [
+    "phrase-catch"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Full-width word",
+   "id": "frame-wide-payoff-word",
+   "group": "beats",
+   "see": "At the payoff, one bold word stretches across the whole width of the screen.",
+   "use_when": "The payoff moment.",
+   "you_need": "The word you say.",
+   "how": "One big word sized to fill the width.",
+   "tags": [],
+   "builds_with": [
+    "phrase-catch",
+    "editorial-type"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Full-screen sentence",
+   "id": "full-screen-sentence",
+   "group": "beats",
+   "see": "The screen becomes a card, and a sentence builds word by word with small icons mixed in.",
+   "use_when": "A key sentence worth reading.",
+   "you_need": "The sentence.",
+   "how": "A full-screen card. Words appear as you say them.",
+   "tags": [],
+   "builds_with": [
+    "editorial-type",
+    "phrase-catch"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Real-life cutaway",
+   "id": "real-life-cutaways",
+   "group": "beats",
+   "see": "When the story gets personal, the screen cuts to clips of real moments and everyday life.",
+   "use_when": "Moments where the human side matters.",
+   "you_need": "Your own footage.",
+   "how": "Cut straight to full-screen clips while your voice keeps going.",
+   "tags": [],
+   "builds_with": [
+    "b-roll"
+   ],
+   "custom": false
+  },
+  {
+   "name": "List tracker",
+   "id": "list-tracking-header",
+   "group": "beats",
+   "see": "A header stays up while you go through the list, showing which step you're on.",
+   "use_when": "Lists and step-by-step videos.",
+   "you_need": "The list.",
+   "how": "The header stays put. The current step fills in when you reach it.",
+   "tags": [],
+   "builds_with": [
+    "step-by-step-list",
+    "progress-meter"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Comment keyword",
+   "id": "comment-keyword-card",
+   "group": "beats",
+   "see": "A white card asks viewers to comment, then the word types in big and holds.",
+   "use_when": "A comment-to-get-it call to action.",
+   "you_need": "The word.",
+   "how": "The card pops in, the word types out, then it holds.",
+   "tags": [],
+   "builds_with": [
+    "typed-comment-and-reply"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Series counter",
+   "id": "series-title-count",
+   "group": "beats",
+   "see": "The series name stays at the top with a small count, and the current item's name sits big below it.",
+   "use_when": "Numbered list videos.",
+   "you_need": "The list.",
+   "how": "The title and count stay put. The item name changes for each item.",
+   "tags": [],
+   "builds_with": [
+    "rolling-digits",
+    "phrase-catch"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Results grid",
+   "id": "results-swap-grid",
+   "group": "beats",
+   "see": "Two rows show results next to the raw clips, swapping every second to show it works on lots of examples.",
+   "use_when": "Proving a process works across the board.",
+   "you_need": "Several real examples.",
+   "how": "A grid of clips that all swap at the same time.",
+   "tags": [],
+   "builds_with": [
+    "background-media-grid",
+    "versus"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Price list",
+   "id": "products-with-price",
+   "group": "beats",
+   "see": "Options stack one under another, each showing what it costs and who it suits.",
+   "use_when": "Comparing things to buy.",
+   "you_need": "Real prices.",
+   "how": "Each row lands in order. The numbers come from your notes.",
+   "tags": [],
+   "builds_with": [
+    "label-chip-deal",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Follow tap",
+   "id": "profile-follow-tap",
+   "group": "beats",
+   "see": "A dark profile screen appears in front of you. The keyword gets posted as a comment, then the follow button gets tapped.",
+   "use_when": "A closing call to action.",
+   "you_need": "Your handle.",
+   "how": "The comment posts, then the button changes to Following.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "follow-button-press",
+    "typed-comment-and-reply"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Agent chat",
+   "id": "assistant-thread",
+   "group": "screens",
+   "see": "Named AI assistants post to each other in a chat, tagging each other as they pass work along.",
+   "use_when": "Explaining AI agents handing off work.",
+   "you_need": "The back-and-forth you want to show.",
+   "how": "A recreated chat, labeled as an illustration. Use a real screen recording if you have one.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "notification-stack",
+    "social-receipt"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Chat to calendar",
+   "id": "request-to-calendar-event",
+   "group": "screens",
+   "see": "A request typed into a chat gives back a link, the link opens a calendar, and the new event shows up.",
+   "use_when": "Showing a task finish in another app.",
+   "you_need": "The steps.",
+   "how": "Recreated screens one after another, labeled as an illustration.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "prompt-type-send",
+    "one-take"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Chat to spreadsheet",
+   "id": "request-to-spreadsheet-rows",
+   "group": "screens",
+   "see": "A request typed into a chat gives back a file, the file opens, and spreadsheet rows fill in.",
+   "use_when": "Showing information land somewhere useful.",
+   "you_need": "The rows to show (nothing private).",
+   "how": "Recreated screens one after another, labeled as an illustration.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "prompt-type-send",
+    "one-take"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Phone texts",
+   "id": "phone-message-thread",
+   "group": "screens",
+   "see": "A text conversation plays out inside a phone.",
+   "use_when": "Showing a conversation.",
+   "you_need": "The messages (nothing private).",
+   "how": "A recreated thread inside a phone, labeled as an illustration.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "social-receipt",
+    "notification-stack"
+   ],
+   "custom": false
+  },
+  {
+   "name": "App click",
+   "id": "app-launch-click",
+   "group": "screens",
+   "see": "The view moves to a computer's app bar, the mouse clicks an icon, and the app opens.",
+   "use_when": "Opening a tool.",
+   "you_need": "The app's icon.",
+   "how": "A recreated app bar and click, with a click sound.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "picture-scene"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Character bubble",
+   "id": "character-aside",
+   "group": "screens",
+   "see": "A small cartoon character pops up beside you and says one line in a speech bubble.",
+   "use_when": "An AI assistant chiming in.",
+   "you_need": "The line it says.",
+   "how": "The character and bubble sit in empty space. Clearly a drawing.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "comment-bubble",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Maker badge",
+   "id": "product-maker-badge",
+   "group": "screens",
+   "see": "A dark rounded badge shows a product's icon and name next to the company that makes it, with one shine across it.",
+   "use_when": "Naming who makes a tool.",
+   "you_need": "The official icon and logo.",
+   "how": "A glassy badge with one shine.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene",
+    "frosted-ui"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Chat answer",
+   "id": "question-typed-answer-streams",
+   "group": "screens",
+   "see": "Your message types out and sends, then the reply fills in line by line.",
+   "use_when": "Showing an AI assistant at work.",
+   "you_need": "The question and the answer.",
+   "how": "Type, send, then the answer fills in.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "prompt-type-send"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Character line-up",
+   "id": "character-line-up",
+   "group": "screens",
+   "see": "Character faces appear in a row, each with a small name tag.",
+   "use_when": "Introducing a set of AI assistants or roles.",
+   "you_need": "The names.",
+   "how": "Faces pop in one at a time with their tags.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "label-chip-deal",
+    "picture-scene"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Building diagram",
+   "id": "simple-concept-diagram",
+   "group": "screens",
+   "see": "A plain diagram builds piece by piece to show how the parts connect.",
+   "use_when": "Explaining a system.",
+   "you_need": "The parts and how they connect.",
+   "how": "Boxes and lines draw in, in order.",
+   "tags": [],
+   "builds_with": [
+    "blueprint",
+    "milestone-marks"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Launch footage",
+   "id": "launch-footage-reveal",
+   "group": "showpieces",
+   "see": "A few seconds of a company's own launch video, slowed down with richer color, and the logo sliding in.",
+   "use_when": "Introducing a big product or launch.",
+   "you_need": "Footage you're allowed to use, and a source label.",
+   "how": "Slow-motion clips with the logo gliding in. Always labeled.",
+   "tags": [],
+   "builds_with": [
+    "b-roll",
+    "look"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Paper cut-out",
+   "id": "paper-cutout-subject",
+   "group": "showpieces",
+   "see": "You become a white-edged paper cut-out, stuck onto torn paper with tape and scribbles.",
+   "use_when": "A playful, handmade moment.",
+   "you_need": "A cut-out of you.",
+   "how": "Your cut-out on paper textures, moving a little choppy, like stop-motion.",
+   "tags": [],
+   "builds_with": [
+    "depth-moment"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Wobbly outline",
+   "id": "wobbling-drawn-outline",
+   "group": "showpieces",
+   "see": "A loose white line traces around you and wobbles a little, with a few small doodles near your head.",
+   "use_when": "A light, fun line.",
+   "you_need": "A cut-out of you.",
+   "how": "The outline follows your cut-out and gets redrawn every few frames so it wiggles.",
+   "tags": [],
+   "builds_with": [
+    "depth-moment",
+    "drawn-annotation"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Dolly zoom",
+   "id": "dolly-zoom",
+   "group": "showpieces",
+   "see": "You stay the same size while the background seems to rush away from you, or toward you.",
+   "use_when": "A reveal or a big realization.",
+   "you_need": "A tripod shot, a cut-out of you and a background image.",
+   "how": "The background zooms one way while you're zoomed the other, timed to your line.",
+   "tags": [],
+   "builds_with": [
+    "depth-moment"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Frosted word",
+   "id": "frosted-wall-word",
+   "group": "showpieces",
+   "see": "One huge word made of frosted glass sits on the wall behind you, blurring whatever's behind it.",
+   "use_when": "One big idea word.",
+   "you_need": "A cut-out of you and some wall space.",
+   "how": "The word sits behind you and blurs the wall behind it.",
+   "tags": [],
+   "builds_with": [
+    "background-word-sequence",
+    "frosted-ui"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Flip cards",
+   "id": "flipping-object-cards",
+   "group": "showpieces",
+   "see": "A small stack of cream cards flips over one by one, each showing one thing and its name.",
+   "use_when": "Listing the parts of a system.",
+   "you_need": "The list.",
+   "how": "The cards flip in order, each with a simple drawing.",
+   "tags": [],
+   "builds_with": [
+    "picture-scene",
+    "label-chip-deal"
+   ],
+   "custom": true
+  },
+  {
+   "name": "Dark room screen",
+   "id": "dark-room-screen",
+   "group": "showpieces",
+   "see": "The explanation plays on a computer screen in a dark room, with a title underneath that stays put.",
+   "use_when": "Explaining an idea with a movie-like feel.",
+   "you_need": "A computer-in-a-dark-room shot, made or filmed.",
+   "how": "Your content goes onto the computer screen.",
+   "tags": [],
+   "builds_with": [
+    "footage-screen-transition",
+    "isolated-subject-light"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Past work wall",
+   "id": "wall-of-past-work",
+   "group": "showpieces",
+   "see": "The wall behind you turns into a grid of your old thumbnails, posts and screenshots.",
+   "use_when": "Showing how much you've made.",
+   "you_need": "Your own covers and posts.",
+   "how": "A grid placed on the wall behind you.",
+   "tags": [],
+   "builds_with": [
+    "background-media-grid"
+   ],
+   "custom": false
+  },
+  {
+   "name": "App backdrop",
+   "id": "app-screen-behind-you",
+   "group": "showpieces",
+   "see": "The room is replaced by a clean chat window, and your request types into its text box just above your head.",
+   "use_when": "Showing a request to an AI tool.",
+   "you_need": "A cut-out of you.",
+   "how": "A full-screen app behind you, with the request typing out.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "subject-over-interface",
+    "prompt-type-send"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Frame break-out",
+   "id": "breaking-out-of-the-card",
+   "group": "showpieces",
+   "see": "Your shot shrinks into a rounded card on a dark background, and your head and hands reach out past its edge.",
+   "use_when": "An opening about thinking outside the box.",
+   "you_need": "Room above your head and a cut-out of you.",
+   "how": "A card version of your shot, with your cut-out on top so you reach past the edge.",
+   "tags": [],
+   "builds_with": [
+    "subject-outside-card"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Phone steps",
+   "id": "phone-step-list",
+   "group": "showpieces",
+   "see": "A dark phone slides in beside you, a list of steps fills in, and a button gets tapped at the end.",
+   "use_when": "Showing a short process on a phone.",
+   "you_need": "The steps.",
+   "how": "The phone slides in, the list fills, the button gets tapped.",
+   "tags": [
+    "illustration"
+   ],
+   "builds_with": [
+    "step-by-step-list",
+    "follow-button-press"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Wall checklist",
+   "id": "wall-checklist",
+   "group": "showpieces",
+   "see": "A small dark card beside your head checks off steps as you say them.",
+   "use_when": "Talking through a process.",
+   "you_need": "Short steps.",
+   "how": "Each item checks off on its word.",
+   "tags": [],
+   "builds_with": [
+    "step-by-step-list"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Wall of notes",
+   "id": "notes-on-the-wall",
+   "group": "showpieces",
+   "see": "One by one, sticky notes, quotes and search results pin up on the wall beside you, each a little crooked.",
+   "use_when": "Showing what sources say about a topic.",
+   "you_need": "Real clippings, or ones clearly shown as examples.",
+   "how": "Notes placed so they look flat against the wall.",
+   "tags": [],
+   "builds_with": [
+    "background-article-cards"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Wall chart",
+   "id": "chart-on-the-wall",
+   "group": "showpieces",
+   "see": "A line chart draws itself on the wall behind you and shoots up at the big number.",
+   "use_when": "A growth story.",
+   "you_need": "Real numbers, or a shape with no numbers on it.",
+   "how": "The line and the number come from the same data, so they match.",
+   "tags": [],
+   "builds_with": [
+    "animated-line-chart"
+   ],
+   "custom": false
+  },
+  {
+   "name": "App window reveal",
+   "id": "pull-back-into-window",
+   "group": "showpieces",
+   "see": "The camera pulls back to show your video was a panel inside an app all along, next to a task list checking off and a progress bar filling.",
+   "use_when": "Revealing that a system made the edit.",
+   "you_need": "Real task steps.",
+   "how": "Your video shrinks into the app window while it keeps playing.",
+   "tags": [],
+   "builds_with": [
+    "video-to-interface-reveal"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Warm look",
+   "id": "warm-soft-grade",
+   "group": "color",
+   "see": "A slightly warm picture with gentle darkening at the edges, and the room a bit blurred behind any cards.",
+   "use_when": "Most everyday videos.",
+   "you_need": "Footage that's well lit.",
+   "how": "Keep the color changes gentle, and check a finished frame before you settle on it.",
+   "tags": [],
+   "builds_with": [
+    "look",
+    "depth-moment"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Bright look",
+   "id": "clean-bright-look",
+   "group": "color",
+   "see": "Soft white panels and thin colored bars, with no badges or emoji.",
+   "use_when": "Calm teaching videos.",
+   "you_need": "Nothing extra.",
+   "how": "Bright, natural color with quiet panels.",
+   "tags": [],
+   "builds_with": [
+    "look"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Spotlight look",
+   "id": "darker-room-lit-speaker",
+   "group": "color",
+   "see": "The room drops into cool shadow while you stay bright, and the shot switches between wide and close.",
+   "use_when": "Serious or interview-style moments.",
+   "you_need": "A clean cut-out of you.",
+   "how": "Darken only the room, not you.",
+   "tags": [],
+   "builds_with": [
+    "isolated-subject-light",
+    "background-dim-and-keyword"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Pastel look",
+   "id": "pastel-canvas-look",
+   "group": "color",
+   "see": "A soft pastel background with playful stickers.",
+   "use_when": "A playful series.",
+   "you_need": "A cut-out of you.",
+   "how": "A flat pastel background behind you.",
+   "tags": [],
+   "builds_with": [
+    "subject-color-background",
+    "look"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Glass look",
+   "id": "frosted-phone-ui-look",
+   "group": "color",
+   "see": "White phone-style cards on frosted glass with soft shadows, one app moment per part.",
+   "use_when": "Clean product demos.",
+   "you_need": "Nothing extra.",
+   "how": "Frosted cards, one per part.",
+   "tags": [],
+   "builds_with": [
+    "frosted-ui",
+    "look"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Vintage look",
+   "id": "warm-sepia-look",
+   "group": "color",
+   "see": "A soft brownish tint over the picture, with cream text and one pale italic line.",
+   "use_when": "Nostalgic, personal stories.",
+   "you_need": "Nothing extra.",
+   "how": "A gentle brown tint over the whole video.",
+   "tags": [],
+   "builds_with": [
+    "look"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Flat color background",
+   "id": "single-color-canvas",
+   "group": "color",
+   "see": "Every scene sits on the same plain color, with white text and white-framed clips, so people know the series at a glance.",
+   "use_when": "Giving a series its own look.",
+   "you_need": "A color you pick.",
+   "how": "Clips framed on one flat color.",
+   "tags": [],
+   "builds_with": [
+    "subject-color-background"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Sound on everything",
+   "id": "sound-on-every-visual",
+   "group": "sound",
+   "see": "Each graphic gets a small sound, like a pop, swoosh, tick or hit, always quieter than your voice.",
+   "use_when": "Edits with lots of graphics.",
+   "you_need": "A sound effects library.",
+   "how": "One sound per action, each quieter than your voice.",
+   "tags": [],
+   "builds_with": [
+    "sound"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Big-moment sounds",
+   "id": "sound-on-big-moments",
+   "group": "sound",
+   "see": "Sound effects are saved for the two or three moments that matter.",
+   "use_when": "Calm edits.",
+   "you_need": "A sound effects library.",
+   "how": "Add sounds only to the key moments.",
+   "tags": [],
+   "builds_with": [
+    "sound"
+   ],
+   "custom": false
+  },
+  {
+   "name": "Quiet music",
+   "id": "quiet-music-bed",
+   "group": "sound",
+   "see": "Low music sits under your voice the whole way through.",
+   "use_when": "Most videos, when music fits.",
+   "you_need": "Music you have the rights to use.",
+   "how": "One steady, quiet track under your voice.",
+   "tags": [],
+   "builds_with": [
+    "music"
+   ],
+   "custom": false
+  }
+ ]
+}

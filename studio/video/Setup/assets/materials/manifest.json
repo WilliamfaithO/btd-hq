@@ -1,0 +1,14 @@
+{
+  "kind": "Original generated material atlas",
+  "generator": "Built-in image_gen",
+  "asset": "material-atlas.png",
+  "sha256": "60686536c46376f6df65a94dbd90a5a5681d319069c454180387bca7fd179260",
+  "quadrants": [
+    "cool uncoated cotton paper",
+    "black sumi ink edge on white",
+    "physical slate/teal two-color print texture",
+    "graphite construction strokes on white"
+  ],
+  "prompt": "One evenly lit flatbed-scanned 2x2 texture atlas, no gutters/labels/text: cool neutral white cotton paper; black sumi ink bleeding into a ragged white edge; slate/teal physical two-color print speckles; pale graphite strokes on white. No scene, object, vignette or perspective.",
+  "use": "Explicitly selected material effects. No raster regions were edited; the renderer samples the atlas quadrants."
+}

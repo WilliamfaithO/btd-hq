@@ -2,9 +2,20 @@
 # SessionStart hook: stdout becomes context for the session.
 # Gives Claude the date in Lagos, the next event countdown, and open P0 items.
 export TZ="Africa/Lagos"
-cd "${CLAUDE_PROJECT_DIR:-.}" 2>/dev/null || exit 0
+start="${CLAUDE_PROJECT_DIR:-$PWD}"
+root="$(git -C "$start" rev-parse --show-toplevel 2>/dev/null || echo "$start")"
+cd "$root" 2>/dev/null || exit 0
+dept="${start#"$root"}"; dept="${dept#/}"
 
 today="$(date +%Y-%m-%d)"
+if [ -n "$dept" ]; then
+  echo "BTD department session: $dept. Today in Lagos: $(date '+%a %d %b %Y, %H:%M %Z')."
+  open_briefs="$(grep -l '^status: *\(open\|in-progress\|waiting\)' "$start"/briefs/*.md 2>/dev/null | wc -l | tr -d ' ')"
+  echo "Open briefs in $dept/briefs: $open_briefs. Last WORKLOG lines:"
+  [ -f "$start/WORKLOG.md" ] && tail -3 "$start/WORKLOG.md" | sed 's/^/  /'
+  echo "Company rules: $root/CLAUDE.md (loaded). Department rules: $dept/CLAUDE.md. Log finished work with /log; record outside humans with /track."
+  exit 0
+fi
 echo "BTD HQ session start. Today in Lagos: $(date '+%a %d %b %Y, %H:%M %Z')."
 
 next_file=""; next_date=""
